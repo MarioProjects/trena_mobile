@@ -1065,19 +1065,13 @@ export default function SessionScreen() {
     candidate.setMilliseconds(0);
 
     const nextStarted = candidate.toISOString();
-    const prevStarted = row?.started_at ? new Date(row.started_at) : null;
     const prevEnded = row?.ended_at ? new Date(row.ended_at) : null;
 
-    // If this workout is already completed, keep `ended_at` aligned when the user edits the date/time.
-    // We preserve the original duration when possible.
+    // If this workout is already completed, keep `ended_at` anchored to the edited
+    // calendar date/time to avoid stale long-duration carry-over.
     let nextEnded: string | undefined = undefined;
     if (prevEnded && !Number.isNaN(prevEnded.getTime())) {
-      const prevStartMs = prevStarted && !Number.isNaN(prevStarted.getTime()) ? prevStarted.getTime() : prevEnded.getTime();
-      const durationMs = Math.max(0, prevEnded.getTime() - prevStartMs);
-      const nextEndDate = new Date(candidate.getTime() + durationMs);
-      nextEndDate.setSeconds(0);
-      nextEndDate.setMilliseconds(0);
-      nextEnded = nextEndDate.toISOString();
+      nextEnded = nextStarted;
     }
 
     setIsUpdatingTime(true);

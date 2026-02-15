@@ -33,6 +33,7 @@ import type {
     MethodBinding,
     MethodInstanceRow,
     MethodKey,
+    PlannedSet,
     PerformedSet,
     SessionExercise,
     WorkoutSessionRow,
@@ -168,6 +169,50 @@ function isSnapshotEmpty(snapshot: WorkoutSessionSnapshotV1): boolean {
 
 function isoNow() {
   return new Date().toISOString();
+}
+
+function isAmrapLikeMethod(methodKey: MethodKey): boolean {
+  return methodKey === "amrap" || (methodKey as any) === "bilbo";
+}
+
+function normalizeAmrapLikePerformedSets(args: {
+  plannedSets: PlannedSet[];
+  performedSets: PerformedSet[];
+}): PerformedSet[] {
+  const plannedWeightBySetId = new Map<string, number>();
+  for (const ps of args.plannedSets ?? []) {
+    if (typeof ps?.id === "string" && Number.isFinite(ps?.weightKg)) {
+      plannedWeightBySetId.set(ps.id, ps.weightKg);
+    }
+  }
+  if (plannedWeightBySetId.size === 0) return args.performedSets ?? [];
+
+  return (args.performedSets ?? []).map((set) => {
+    const prescribedWeight = plannedWeightBySetId.get(set.id);
+    if (!Number.isFinite(prescribedWeight)) return set;
+    return {
+      ...set,
+      // Enforce method-prescribed load for AMRAP/Bilbo sets.
+      weightKg: prescribedWeight,
+    };
+  });
+}
+
+function normalizeMethodExercisesForPersistence(
+  exercises: SessionExercise[],
+): SessionExercise[] {
+  return (exercises ?? []).map((ex) => {
+    if (ex.source.type !== "method") return ex;
+    if (!isAmrapLikeMethod(ex.source.methodKey)) return ex;
+
+    return {
+      ...ex,
+      performedSets: normalizeAmrapLikePerformedSets({
+        plannedSets: ex.plannedSets ?? [],
+        performedSets: ex.performedSets ?? [],
+      }),
+    };
+  });
 }
 
 async function getLatestStateForMethodInstanceLocal(args: {
@@ -1029,18 +1074,23 @@ export async function finishSessionAndAdvanceMethods(args: {
     return null;
   }
 
+  const normalizedSnapshot: WorkoutSessionSnapshotV1 = {
+    ...args.snapshot,
+    exercises: normalizeMethodExercisesForPersistence(args.snapshot.exercises),
+  };
+
   // 1) Save the finished session locally.
   const endedAt = isoNow();
   await updateSessionFieldsLocal({
     userId,
     id: args.id,
-    patch: { ended_at: endedAt, snapshot: args.snapshot, status: "done" },
+    patch: { ended_at: endedAt, snapshot: normalizedSnapshot, status: "done" },
   });
   const saved = await getSessionLocal({ userId, id: args.id });
   if (!saved) throw new Error("Session not found.");
 
   // 2) Aggregate per-method updates (avoid advancing 5/3/1 multiple times in one session).
-  const methodExercises = args.snapshot.exercises.filter(
+  const methodExercises = normalizedSnapshot.exercises.filter(
     (x) => x.source.type === "method",
   ) as Array<
     SessionExercise & {
@@ -1125,7 +1175,7 @@ export async function finishSessionAndAdvanceMethods(args: {
   const normalized = normalizeSession({
     ...saved,
     ended_at: endedAt,
-    snapshot: args.snapshot,
+    snapshot: normalizedSnapshot,
   });
   await enqueueOutbox({
     id: makeUuid(),

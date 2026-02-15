@@ -479,6 +479,7 @@ async function getLatestStateForMethodInstance(args: {
     .contains("snapshot", {
       exercises: [{ source: { methodInstanceId: args.methodInstanceId } }],
     })
+    .order("started_at", { ascending: false })
     .order("ended_at", { ascending: false })
     .limit(1);
 

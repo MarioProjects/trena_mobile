@@ -432,7 +432,7 @@ export async function listRecentCompletedSessionsLocal(args: { userId: string; l
      WHERE user_id = ?
        AND deleted_at IS NULL
        AND ended_at IS NOT NULL
-     ORDER BY ended_at DESC
+     ORDER BY started_at DESC, ended_at DESC, updated_at DESC
      LIMIT ?`,
     [args.userId, limit]
   );
