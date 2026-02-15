@@ -1,0 +1,69 @@
+{
+  "amrap-method": {
+    "name": "AMRAP Method",
+    "description": "A method focusing on explosive strength using a single AMRAP (As Many Reps As Possible) set with cyclical progression.",
+    "long_description": "The AMRAP Method operates on a cyclical progression model where athletes perform a single maximal-effort set to failure per session. Starting with moderate loads near 50% of capacity, the lifter executes repetitions with maximum explosive velocity, strictly ensuring a distinct muscular pause at the bottom to eliminate momentum and rebound. As weight increases incrementally each session, the repetition count naturally decreases from high ranges down to a threshold (typically 15 reps), triggering a cycle reset that drives continuous neural and hypertrophic adaptation.",
+    "dos": [
+      "Do warm up thoroughly before the main set.",
+      "Do perform the repetitions as explosively as possible.",
+      "Do track your records meticulously."
+    ],
+    "donts": [
+      "Don't grind the reps; speed is key.",
+      "Don't do this for every exercise; focus on main compounds."
+    ]
+  },
+  "wendler-531": {
+    "name": "Jim Wendler's 5/3/1",
+    "description": "A slow and steady progression system based on monthly cycles using 90% of your 1RM.",
+    "long_description": "One of the most popular strength programs in existence. It revolves around four main lifts (Squat, Deadlift, Bench, Press) and uses a wave loading progression over 3 or 4 weeks. It emphasizes starting light and progressing slowly.",
+    "dos": [
+      "Do calculate your training max correctly (90% of true 1RM).",
+      "Do focus on the PR set (the final set of the main lift).",
+      "Do stick to the program for at least 6 months."
+    ],
+    "donts": [
+      "Don't increase the weight faster than the program prescribes.",
+      "Don't skip the assistance work (but don't overdo it either)."
+    ]
+  },
+  "madcow-5x5": {
+    "name": "Madcow 5x5",
+    "description": "A weekly periodization model for those who have stalled on beginner linear progression.",
+    "long_description": "Unlike beginner programs where you increase weight every workout, Madcow increases weight weekly. It utilizes 'ramping sets' where only the final set of 5 is the heavy top set.",
+    "dos": [
+      "Do follow the spreadsheet/calculator strictly.",
+      "Do treat the light day (Wednesday) seriously for recovery."
+    ],
+    "donts": [
+      "Don't underestimate the volume; it catches up quickly.",
+      "Don't skip the deload weeks."
+    ]
+  },
+  "phat": {
+    "name": "PHAT",
+    "description": "Power Hypertrophy Adaptive Training. Combines heavy lifting and bodybuilding work.",
+    "long_description": "Dr. Layne Norton's program. The first two days of the week are split into Upper and Lower Power days. The last three days are bodybuilding 'hypertrophy' days with higher reps and shorter rest periods.",
+    "dos": [
+      "Do keep the power days heavy and the hypertrophy days explosive.",
+      "Do manage fatigue; this is a high-volume program."
+    ],
+    "donts": [
+      "Don't lift heavy on hypertrophy days; focus on the 'pump'.",
+      "Don't skip the rest days."
+    ]
+  },
+  "smolov": {
+    "name": "Smolov",
+    "description": "A very intense Russian squat cycle designed to add significant weight to your max.",
+    "long_description": "Split into phases (Base, Switching, Intense). It requires squatting 4 times a week at high percentages. High risk of injury but high reward.",
+    "dos": [
+      "Do eat and sleep significantly more than usual.",
+      "Do stretch and foam roll daily."
+    ],
+    "donts": [
+      "Don't do this if you have any existing injuries.",
+      "Don't perform other heavy leg work (deadlifts) during the Base cycle."
+    ]
+  }
+}

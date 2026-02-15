@@ -45,6 +45,7 @@ import { SvgUri } from 'react-native-svg';
 import { rgba } from '@/constants/theme';
 import { useAuthContext } from '@/hooks/use-auth-context';
 import { useTrenaTheme } from '@/hooks/use-theme-context';
+import '@/lib/i18n'; // Initialize i18n
 import { hasSupabaseConfig } from '@/lib/supabase';
 import AuthProvider from '@/providers/auth-provider';
 import SettingsProvider from '@/providers/settings-provider';

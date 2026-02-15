@@ -6,6 +6,7 @@ import { learnData } from '@/data/learn';
 import { useTrenaTheme } from '@/hooks/use-theme-context';
 import { router, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 import { ActivityIndicator, Image, Modal, Pressable, RefreshControl, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
@@ -266,6 +267,7 @@ function WorkoutTagIcon({ tag, size = 16, color }: { tag: WorkoutTag; size?: num
 }
 
 export default function ActivitiesIndexScreen() {
+  const { t } = useTranslation('activities');
   const { colors } = useTrenaTheme();
   const styles = React.useMemo(() => createStyles(colors), [colors]);
   const params = useLocalSearchParams<{ toast?: string }>();
@@ -556,7 +558,7 @@ export default function ActivitiesIndexScreen() {
   const sourceCount = sessions.length;
   const filteredCount = filteredSessions.length;
   const showNoMatches = filterActive && filteredCount === 0;
-  const todaySectionTitle = !isLoading && sourceCount === 0 ? 'Your workouts' : 'Today workouts';
+  const todaySectionTitle = !isLoading && sourceCount === 0 ? t('sections.yourWorkouts') : t('sections.todayWorkouts');
 
   const renderSessionCard = (s: WorkoutSessionRow) => {
     const status = getEffectiveWorkoutSessionStatus(s);
@@ -589,12 +591,12 @@ export default function ActivitiesIndexScreen() {
               >
                 <Text style={styles.badgeText}>
                   {status === 'pending'
-                    ? 'PENDING'
+                    ? t('status.pending')
                     : status === 'in_progress'
-                      ? 'IN PROGRESS'
+                      ? t('status.inProgress')
                       : status === 'cancelled'
-                        ? 'CANCELLED'
-                        : 'DONE'}
+                        ? t('status.cancelled')
+                        : t('status.done')}
                 </Text>
               </View>
               <Pressable
@@ -646,7 +648,7 @@ export default function ActivitiesIndexScreen() {
           }
         >
           <View style={styles.titleRow}>
-            <Text style={styles.title}>Activities</Text>
+            <Text style={styles.title}>{t('title')}</Text>
             <Pressable
               accessibilityRole="button"
               accessibilityLabel="Filter workouts"
@@ -666,21 +668,21 @@ export default function ActivitiesIndexScreen() {
           </View>
 
           <View style={[styles.section, ((!isLoading && sourceCount === 0) || showNoMatches) && styles.sectionFill]}>
-            {!showNoMatches && <Text style={styles.sectionTitle}>{queryActive ? 'Search results' : todaySectionTitle}</Text>}
+            {!showNoMatches && <Text style={styles.sectionTitle}>{queryActive ? t('sections.searchResults') : todaySectionTitle}</Text>}
             {isLoading ? (
               <WorkoutsSkeleton />
             ) : sourceCount === 0 ? (
               <View style={styles.emptyStateContent}>
-                <Text style={styles.body}>No workouts yet. Start your first session to see it here.</Text>
+                <Text style={styles.body}>{t('workout.noWorkoutsYet')}</Text>
                 <View style={styles.emptyIllustrationWrapper}>
                   <Image source={DrinkWaterIllustration} style={styles.emptyImage} resizeMode="contain" />
                 </View>
               </View>
             ) : showNoMatches ? (
               <View style={styles.noMatchesContent}>
-                <Text style={styles.noMatchesTitle}>No workouts found</Text>
+                <Text style={styles.noMatchesTitle}>{t('workout.noWorkoutsFound')}</Text>
                 <Text style={styles.noMatchesBody}>
-                  No workouts match your current filters. Try adjusting or clearing your filters to see more results.
+                  {t('workout.noWorkoutsFoundMessage')}
                 </Text>
                 <View style={styles.noMatchesIllustrationWrapper}>
                   <Image source={DrinkWaterIllustration} style={styles.noMatchesImage} resizeMode="contain" />
@@ -689,7 +691,7 @@ export default function ActivitiesIndexScreen() {
             ) : queryActive ? (
               <View style={styles.list}>{filteredSessions.map(renderSessionCard)}</View>
             ) : today.length === 0 ? (
-              <Text style={styles.body}>No workouts logged today.</Text>
+              <Text style={styles.body}>{t('workout.noWorkoutsToday')}</Text>
             ) : (
               <View style={styles.list}>{today.map(renderSessionCard)}</View>
             )}
@@ -698,18 +700,18 @@ export default function ActivitiesIndexScreen() {
           {!isLoading && sourceCount > 0 && !showNoMatches && !queryActive ? (
             <>
               <View style={styles.section}>
-                <Text style={styles.sectionTitle}>Future workouts</Text>
+                <Text style={styles.sectionTitle}>{t('sections.futureWorkouts')}</Text>
                 {future.length === 0 ? (
-                  <Text style={styles.body}>No future workouts.</Text>
+                  <Text style={styles.body}>{t('workout.noFutureWorkouts')}</Text>
                 ) : (
                   <View style={styles.list}>{future.map(renderSessionCard)}</View>
                 )}
               </View>
 
               <View style={styles.section}>
-                <Text style={styles.sectionTitle}>Recent workouts</Text>
+                <Text style={styles.sectionTitle}>{t('sections.recentWorkouts')}</Text>
                 {recent.length === 0 ? (
-                  <Text style={styles.body}>No recent workouts.</Text>
+                  <Text style={styles.body}>{t('workout.noRecentWorkouts')}</Text>
                 ) : (
                   <View style={styles.list}>{recent.map(renderSessionCard)}</View>
                 )}
@@ -725,7 +727,7 @@ export default function ActivitiesIndexScreen() {
             style={({ pressed }) => [styles.primaryButton, pressed && styles.pressed]}
           >
             <PlayIcon size={20} color={colors.onPrimary} strokeWidth={1.5} />
-            <Text style={styles.primaryButtonText}>Start workout</Text>
+            <Text style={styles.primaryButtonText}>{t('workout.startWorkout')}</Text>
           </Pressable>
         </View>
       </View>
@@ -743,7 +745,7 @@ export default function ActivitiesIndexScreen() {
               onPress={() => menuTargetId && openRename(menuTargetId)}
             >
               <CharacterIcon size={20} color={colors.text} />
-              <Text style={styles.menuItemText}>Rename Workout</Text>
+              <Text style={styles.menuItemText}>{t('workout.rename')}</Text>
             </Pressable>
 
             <View style={styles.menuSeparator} />
@@ -767,25 +769,25 @@ export default function ActivitiesIndexScreen() {
                 };
 
                 showActionSheet({
-                  title: 'Modify status',
+                  title: t('statusAction.modifyStatus'),
                   options: [
                     {
-                      text: 'Pending',
+                      text: t('statusAction.pending'),
                       onPress: () => setStatus('pending'),
                       tint: { backgroundColor: 'rgba(59, 130, 246, 0.16)', borderColor: 'rgba(59, 130, 246, 0.45)', textColor: colors.text },
                     },
                     {
-                      text: 'In progress',
+                      text: t('statusAction.inProgress'),
                       onPress: () => setStatus('in_progress'),
                       tint: { backgroundColor: 'rgba(255, 214, 0, 0.10)', borderColor: 'rgba(255, 214, 0, 0.35)', textColor: colors.text },
                     },
                     {
-                      text: 'Done',
+                      text: t('statusAction.done'),
                       onPress: () => setStatus('done'),
                       tint: { backgroundColor: 'rgba(70, 255, 150, 0.08)', borderColor: 'rgba(70, 255, 150, 0.25)', textColor: colors.text },
                     },
                     {
-                      text: 'Cancelled',
+                      text: t('statusAction.cancelled'),
                       onPress: () => setStatus('cancelled'),
                       tint: { backgroundColor: rgba(colors.accentRed, 0.12), borderColor: rgba(colors.accentRed, 0.35), textColor: colors.text },
                     },

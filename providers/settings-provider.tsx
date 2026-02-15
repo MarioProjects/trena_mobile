@@ -1,4 +1,5 @@
 import { DEFAULT_SETTINGS, SettingsContext, type UserSettings } from '@/hooks/use-settings';
+import { changeLanguage, type LanguageSetting } from '@/lib/i18n';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import React, { PropsWithChildren, useCallback, useEffect, useMemo, useState } from 'react';
 
@@ -19,6 +20,10 @@ export default function SettingsProvider({ children }: PropsWithChildren) {
             const parsed = JSON.parse(stored);
             if (parsed && typeof parsed === 'object') {
               setSettingsState((prev) => ({ ...prev, ...parsed }));
+              // Sync language with i18next on load
+              if (parsed.language) {
+                changeLanguage(parsed.language as LanguageSetting);
+              }
             }
           } catch (e) {
             console.error('Failed to parse settings', e);
@@ -35,10 +40,14 @@ export default function SettingsProvider({ children }: PropsWithChildren) {
     };
   }, []);
 
-  const updateSetting = useCallback((key: keyof UserSettings, value: boolean) => {
+  const updateSetting = useCallback(<K extends keyof UserSettings>(key: K, value: UserSettings[K]) => {
     setSettingsState((prev) => {
       const next = { ...prev, [key]: value };
       AsyncStorage.setItem(SETTINGS_KEY, JSON.stringify(next)).catch(() => {});
+      // Sync language with i18next when changed
+      if (key === 'language') {
+        changeLanguage(value as LanguageSetting);
+      }
       return next;
     });
   }, []);

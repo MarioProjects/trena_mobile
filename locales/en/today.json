@@ -1,0 +1,46 @@
+{
+  "title": "Today",
+  "greeting": {
+    "morning": "Good morning",
+    "afternoon": "Good afternoon",
+    "evening": "Good evening"
+  },
+  "sections": {
+    "upNext": "Next up",
+    "recent": "Recent Activity",
+    "quickStart": "Quick Start",
+    "recentWorkouts": "Recent workouts"
+  },
+  "workout": {
+    "startWorkout": "Start workout",
+    "continueWorkout": "Continue workout",
+    "openWorkout": "Open workout",
+    "viewDetails": "View Details",
+    "noWorkouts": "No workouts scheduled",
+    "completed": "Completed",
+    "scheduled": "Scheduled",
+    "inProgress": "In progress",
+    "startAWorkout": "Start a workout",
+    "yourFirstOne": "Your first one can be simple.",
+    "readyWhenYouAre": "Ready when you are.",
+    "noRecent": "No recent workouts in the last 7 days."
+  },
+  "stats": {
+    "workouts": "Workouts",
+    "thisWeek": "this week",
+    "streak": "Streak",
+    "week": "week",
+    "weeks": "weeks",
+    "workoutsCompleted": "Workouts Completed",
+    "totalVolume": "Total Volume",
+    "streakDays": "Day Streak"
+  },
+  "errors": {
+    "couldntLoad": "Couldn't load Today",
+    "tryAgain": "Try again"
+  },
+  "empty": {
+    "title": "No activity yet",
+    "subtitle": "Start your first workout to see your progress here"
+  }
+}

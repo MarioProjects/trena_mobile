@@ -1,0 +1,132 @@
+{
+  "exercise-deadlift": {
+    "name": "Soulevé de Terre",
+    "description": "Soulever un poids mort du sol. Développe la force totale du corps.",
+    "long_description": "Engage les ischio-jambiers, les fessiers, le bas du dos, les dorsaux et la préhension. C'est un test pur de force nécessitant de soulever la barre du sol jusqu'à la position de verrouillage.",
+    "dos": [
+      "Gardez la barre près de vos tibias.",
+      "Engagez vos dorsaux avant de tirer."
+    ],
+    "donts": [
+      "N'arrondissez pas le bas du dos (dos de chat).",
+      "N'hyperextendez pas le dos au sommet."
+    ]
+  },
+  "exercise-bench": {
+    "name": "Développé Couché",
+    "description": "L'exercice principal de poussée du haut du corps. Cible la poitrine, les épaules et les triceps.",
+    "long_description": "Allongé sur un banc, l'athlète déverrouille le poids, l'abaisse vers la poitrine et le repousse vers le haut. Il permet la charge la plus lourde de la musculature du haut du corps.",
+    "dos": [
+      "Gardez vos pieds fermement plantés au sol.",
+      "Rétractez vos omoplates (pincez-les ensemble)."
+    ],
+    "donts": [
+      "N'évasez pas vos coudes à 90 degrés.",
+      "Ne faites pas rebondir la barre sur votre poitrine."
+    ]
+  },
+  "exercise-high-bar-squat": {
+    "name": "Squat Barre Haute",
+    "description": "Une variation de squat avec la barre sur les trapèzes supérieurs, typiquement plus droite et axée sur les quadriceps.",
+    "long_description": "Avec la barre reposant plus haut sur les trapèzes, le pratiquant maintient généralement un torse plus droit et permet aux genoux d'avancer davantage, augmentant l'implication des quadriceps. Gardez la trajectoire de la barre verticale au-dessus du milieu du pied et contrôlez la profondeur avec un gainage fort.",
+    "dos": [
+      "Gardez la poitrine haute et les côtes basses avec un gainage fort.",
+      "Laissez les genoux passer au-dessus des orteils et gardez les talons au sol."
+    ],
+    "donts": [
+      "Ne vous relâchez pas en bas ; restez tendu.",
+      "Ne basculez pas sur les orteils ; gardez la pression équilibrée sur le milieu du pied."
+    ]
+  },
+  "exercise-low-bar-squat": {
+    "name": "Squat Barre Basse",
+    "description": "Une variation de squat avec la barre plus basse sur le dos pour tirer parti des hanches et de la chaîne postérieure.",
+    "long_description": "Avec la barre placée sur les deltoïdes arrière (sous les trapèzes), le pratiquant utilise un angle de torse légèrement plus vers l'avant et une poussée des hanches. Permet souvent des charges plus lourdes et est commun en powerlifting. Maintenez un gainage rigide et une trajectoire de barre constante au-dessus du milieu du pied.",
+    "dos": [
+      "Créez une plateforme stable sur les deltoïdes arrière et gardez les poignets neutres.",
+      "Gainez fort et gardez la barre au-dessus du milieu du pied."
+    ],
+    "donts": [
+      "Ne laissez pas la barre remonter sur votre dos en vous relevant.",
+      "Ne perdez pas la tension du haut du dos ; ça fait s'effondrer le squat."
+    ]
+  },
+  "exercise-pull-ups": {
+    "name": "Tractions",
+    "description": "Une traction verticale au poids de corps axée sur les dorsaux, le haut du dos et les biceps.",
+    "long_description": "Suspendez-vous à une barre de traction avec une prise pronée, puis tirez votre poitrine vers la barre en poussant les coudes vers le bas et l'arrière. Contrôlez la descente jusqu'à une suspension complète. Utilisez une assistance ou des bandes si nécessaire pour maintenir des répétitions de qualité.",
+    "dos": [
+      "Commencez chaque rep depuis une suspension contrôlée et engagez les dorsaux.",
+      "Pensez 'coudes vers les poches' pour éviter de trop utiliser les bras."
+    ],
+    "donts": [
+      "Ne faites pas de kipping ou de balancement sauf si vous faites un style spécifique de kipping.",
+      "Ne tendez pas le cou ; gardez-le neutre."
+    ]
+  },
+  "exercise-dips": {
+    "name": "Dips",
+    "description": "Un mouvement de poussée au poids de corps qui développe les triceps et la poitrine.",
+    "long_description": "Soutenez-vous sur des barres parallèles, descendez avec contrôle jusqu'à ce que les épaules soient confortablement en dessous des coudes (selon la mobilité), puis remontez jusqu'au verrouillage. Une légère inclinaison vers l'avant augmente l'implication de la poitrine ; un torse plus droit déplace l'accent sur les triceps.",
+    "dos": [
+      "Gardez les épaules basses et stables et utilisez une amplitude contrôlée.",
+      "Verrouillez avec contrôle en haut."
+    ],
+    "donts": [
+      "Ne plongez pas dans la position basse.",
+      "Ne forcez pas la profondeur au-delà d'une amplitude confortable de l'épaule."
+    ]
+  },
+  "exercise-barbell-row": {
+    "name": "Rowing Barre",
+    "description": "Une traction horizontale composée qui développe les dorsaux, le haut du dos et la préhension.",
+    "long_description": "Penchez-vous aux hanches avec un dos plat, puis ramez la barre vers les côtes inférieures/abdomen supérieur. Contrôlez l'excentrique et gardez l'angle du torse constant. Excellent équilibre pour le volume de poussée.",
+    "dos": [
+      "Gardez le dos plat et gainez le core.",
+      "Tirez les coudes en arrière et serrez le haut du dos."
+    ],
+    "donts": [
+      "N'utilisez pas de balancement corporel excessif pour déplacer la charge.",
+      "N'arrondissez pas le bas du dos pendant la flexion."
+    ]
+  },
+  "exercise-running": {
+    "name": "Course à Pied",
+    "description": "Une activité cardio fondamentale pour l'endurance, la santé et le conditionnement.",
+    "long_description": "Courez à un rythme régulier facile pour la base aérobie, ou utilisez des intervalles pour le conditionnement. Maintenez une posture haute, une légère inclinaison vers l'avant et des pas rapides et légers. Progressez le volume graduellement pour réduire le risque de blessure.",
+    "dos": [
+      "Augmentez le volume graduellement (règle des 10% comme guide).",
+      "Maintenez une cadence qui semble rapide et légère."
+    ],
+    "donts": [
+      "N'augmentez pas l'intensité et le volume en même temps.",
+      "N'ignorez pas la douleur persistante ; ajustez et récupérez."
+    ]
+  },
+  "exercise-push-ups": {
+    "name": "Pompes",
+    "description": "Un exercice fondamental de poussée au poids de corps pour la poitrine, les épaules et les triceps.",
+    "long_description": "Depuis une position de planche avec les mains sous les épaules, abaissez la poitrine vers le sol en gardant le corps rigide, puis repoussez vers le haut. Les variations (inclinées, déclinées, lestées) ajustent la difficulté. Excellent pour le volume et la pratique technique.",
+    "dos": [
+      "Gardez une ligne droite de la tête aux talons et gainez le core.",
+      "Utilisez une amplitude complète de mouvement avec un tempo contrôlé."
+    ],
+    "donts": [
+      "Ne laissez pas les hanches s'affaisser ou monter.",
+      "N'évasez pas excessivement les coudes ; gardez un angle confortable."
+    ]
+  },
+  "exercise-rdl": {
+    "name": "Soulevé de Terre Roumain (RDL)",
+    "description": "Un mouvement de charnière de hanche partant du haut vers le bas, axé sur l'étirement.",
+    "long_description": "Commencez debout avec la barre. Poussez les hanches en arrière tout en gardant les jambes légèrement fléchies mais rigides. Abaissez la barre le long des tibias jusqu'à sentir un étirement profond dans les ischio-jambiers, puis poussez les hanches vers l'avant pour vous relever.",
+    "dos": [
+      "Gardez la barre en contact avec vos jambes.",
+      "Concentrez-vous sur pousser les hanches en arrière, pas sur se pencher."
+    ],
+    "donts": [
+      "N'arrondissez pas le bas du dos.",
+      "N'abaissez pas les poids au-delà de votre limite de flexibilité."
+    ]
+  }
+}

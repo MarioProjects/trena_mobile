@@ -1,0 +1,69 @@
+{
+  "amrap-method": {
+    "name": "Méthode AMRAP",
+    "description": "Une méthode axée sur la force explosive utilisant une seule série AMRAP (Autant de Répétitions Que Possible) avec progression cyclique.",
+    "long_description": "La Méthode AMRAP fonctionne sur un modèle de progression cyclique où les athlètes effectuent une seule série d'effort maximal jusqu'à l'échec par session. En commençant avec des charges modérées près de 50% de la capacité, le pratiquant exécute des répétitions avec une vélocité explosive maximale, en assurant strictement une pause musculaire distincte en bas pour éliminer l'élan et le rebond. À mesure que le poids augmente progressivement à chaque session, le nombre de répétitions diminue naturellement des plages élevées jusqu'à un seuil (typiquement 15 reps), déclenchant une réinitialisation de cycle qui entraîne une adaptation neurale et hypertrophique continue.",
+    "dos": [
+      "Échauffez-vous complètement avant la série principale.",
+      "Effectuez les répétitions aussi explosives que possible.",
+      "Suivez vos records méticuleusement."
+    ],
+    "donts": [
+      "Ne forcez pas les reps ; la vitesse est la clé.",
+      "Ne faites pas cela pour chaque exercice ; concentrez-vous sur les composés principaux."
+    ]
+  },
+  "wendler-531": {
+    "name": "5/3/1 de Jim Wendler",
+    "description": "Un système de progression lent et régulier basé sur des cycles mensuels utilisant 90% de votre 1RM.",
+    "long_description": "L'un des programmes de force les plus populaires qui existent. Il tourne autour de quatre mouvements principaux (Squat, Soulevé de Terre, Développé Couché, Développé) et utilise une progression de charge ondulée sur 3 ou 4 semaines. Il met l'accent sur commencer léger et progresser lentement.",
+    "dos": [
+      "Calculez correctement votre max d'entraînement (90% du vrai 1RM).",
+      "Concentrez-vous sur la série PR (la série finale du mouvement principal).",
+      "Restez sur le programme pendant au moins 6 mois."
+    ],
+    "donts": [
+      "N'augmentez pas le poids plus vite que le programme ne le prescrit.",
+      "Ne sautez pas le travail d'assistance (mais n'en faites pas trop non plus)."
+    ]
+  },
+  "madcow-5x5": {
+    "name": "Madcow 5x5",
+    "description": "Un modèle de périodisation hebdomadaire pour ceux qui ont stagné sur la progression linéaire débutant.",
+    "long_description": "Contrairement aux programmes débutants où vous augmentez le poids à chaque entraînement, Madcow augmente le poids chaque semaine. Il utilise des 'séries en rampe' où seule la série finale de 5 est la série lourde principale.",
+    "dos": [
+      "Suivez strictement le tableur/calculateur.",
+      "Prenez au sérieux le jour léger (Mercredi) pour la récupération."
+    ],
+    "donts": [
+      "Ne sous-estimez pas le volume ; ça vous rattrape vite.",
+      "Ne sautez pas les semaines de décharge."
+    ]
+  },
+  "phat": {
+    "name": "PHAT",
+    "description": "Entraînement Adaptatif de Puissance et Hypertrophie. Combine le soulevé lourd et le travail de culturisme.",
+    "long_description": "Le programme du Dr. Layne Norton. Les deux premiers jours de la semaine sont divisés en jours de Puissance Haut et Bas du corps. Les trois derniers jours sont des jours 'd'hypertrophie' de culturisme avec plus de répétitions et des périodes de repos plus courtes.",
+    "dos": [
+      "Gardez les jours de puissance lourds et les jours d'hypertrophie explosifs.",
+      "Gérez la fatigue ; c'est un programme à haut volume."
+    ],
+    "donts": [
+      "Ne soulevez pas lourd les jours d'hypertrophie ; concentrez-vous sur la 'congestion'.",
+      "Ne sautez pas les jours de repos."
+    ]
+  },
+  "smolov": {
+    "name": "Smolov",
+    "description": "Un cycle de squat russe très intense conçu pour ajouter un poids significatif à votre max.",
+    "long_description": "Divisé en phases (Base, Transition, Intense). Il nécessite de faire du squat 4 fois par semaine à des pourcentages élevés. Risque élevé de blessure mais haute récompense.",
+    "dos": [
+      "Mangez et dormez significativement plus que d'habitude.",
+      "Étirez-vous et utilisez le foam roller quotidiennement."
+    ],
+    "donts": [
+      "Ne faites pas cela si vous avez des blessures existantes.",
+      "N'effectuez pas d'autre travail lourd de jambes (soulevé de terre) pendant le cycle Base."
+    ]
+  }
+}

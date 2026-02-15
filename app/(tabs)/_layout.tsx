@@ -5,9 +5,11 @@ import { useHaptics } from '@/hooks/use-haptics';
 import { useTrenaTheme } from '@/hooks/use-theme-context';
 import { Redirect, router, Tabs } from 'expo-router';
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 export default function TabsLayout() {
+  const { t } = useTranslation('common');
   const { isLoading, isLoggedIn } = useAuthContext();
   const { colors } = useTrenaTheme();
   const haptics = useHaptics();
@@ -51,7 +53,7 @@ export default function TabsLayout() {
         <Tabs.Screen
           name="today"
           options={{
-            title: 'Today',
+            title: t('navigation.today'),
             tabBarIcon: ({ color, size }) => (
               <TodayIcon color={color} size={typeof size === 'number' ? size : 24} />
             ),
@@ -60,7 +62,7 @@ export default function TabsLayout() {
         <Tabs.Screen
           name="activities"
           options={{
-            title: 'Activities',
+            title: t('navigation.activities'),
             tabBarIcon: ({ color, size }) => (
               <EnergyIcon color={color} size={typeof size === 'number' ? size : 24} />
             ),
@@ -69,7 +71,7 @@ export default function TabsLayout() {
         <Tabs.Screen
           name="stats"
           options={{
-            title: 'Stats',
+            title: t('navigation.stats'),
             tabBarIcon: ({ color, size }) => (
               <ActivitiesIcon color={color} size={typeof size === 'number' ? size : 24} />
             ),
@@ -78,7 +80,7 @@ export default function TabsLayout() {
         <Tabs.Screen
           name="learn"
           options={{
-            title: 'Learn',
+            title: t('navigation.learn'),
             tabBarIcon: ({ color, size }) => (
               <LearnIcon color={color} size={typeof size === 'number' ? size : 24} />
             ),
@@ -94,7 +96,7 @@ export default function TabsLayout() {
         <Tabs.Screen
           name="profile"
           options={{
-            title: 'Profile',
+            title: t('navigation.profile'),
             tabBarIcon: ({ color, size }) => (
               <ProfileIcon color={color} size={typeof size === 'number' ? size : 24} />
             ),

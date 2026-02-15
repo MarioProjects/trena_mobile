@@ -1,0 +1,69 @@
+{
+  "title": "Athlete Profile",
+  "memberSince": "Member since {{date}}",
+  "loggedInVia": "Logged in via {{method}}",
+  "sections": {
+    "accountSettings": "Account Settings"
+  },
+  "settings": {
+    "appearance": {
+      "title": "Appearance",
+      "subtitle": {
+        "dark": "Dark theme",
+        "monoBlue": "Mono Blue theme"
+      },
+      "options": {
+        "dark": "Dark",
+        "monoBlue": "Mono Blue"
+      },
+      "selectTitle": "Select Appearance"
+    },
+    "language": {
+      "title": "Language",
+      "subtitle": "{{language}}",
+      "options": {
+        "system": "System Default",
+        "en": "English",
+        "es": "Español",
+        "fr": "Français"
+      },
+      "selectTitle": "Select Language"
+    },
+    "notifications": {
+      "title": "Workout Reminders",
+      "subtitle": "Notify when a plan is due"
+    },
+    "haptics": {
+      "title": "Haptic Feedback",
+      "subtitle": "Vibrate on interactions"
+    }
+  },
+  "avatar": {
+    "changeTitle": "Change Profile Picture",
+    "takePhoto": "Take Photo",
+    "chooseGallery": "Choose from Gallery",
+    "permissionRequired": "Permission required",
+    "permissionMessage": "We need access to your {{source}} to change your profile picture.",
+    "permissionCamera": "camera",
+    "permissionGallery": "gallery",
+    "selectionError": "Selection error",
+    "uploadFailed": "Upload failed"
+  },
+  "auth": {
+    "logOut": "Log Out",
+    "loggingOut": "Logging Out…",
+    "signOutFailed": "Sign out failed",
+    "loginMethods": {
+      "demo": "Demo",
+      "google": "Google",
+      "email": "Email (OTP)",
+      "unknown": "Unknown"
+    }
+  },
+  "alerts": {
+    "notificationsDisabled": {
+      "title": "Notifications Disabled",
+      "message": "Please enable notification permissions in your device settings to receive workout reminders."
+    }
+  }
+}

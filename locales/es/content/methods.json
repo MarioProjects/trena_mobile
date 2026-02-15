@@ -1,0 +1,69 @@
+{
+  "amrap-method": {
+    "name": "Método AMRAP",
+    "description": "Un método enfocado en fuerza explosiva usando una sola serie AMRAP (Tantas Repeticiones Como Sea Posible) con progresión cíclica.",
+    "long_description": "El Método AMRAP opera en un modelo de progresión cíclica donde los atletas realizan una sola serie de máximo esfuerzo hasta el fallo por sesión. Comenzando con cargas moderadas cerca del 50% de la capacidad, el levantador ejecuta repeticiones con máxima velocidad explosiva, asegurando estrictamente una pausa muscular distintiva en la parte inferior para eliminar el impulso y el rebote. A medida que el peso aumenta incrementalmente cada sesión, el conteo de repeticiones disminuye naturalmente desde rangos altos hasta un umbral (típicamente 15 reps), activando un reinicio de ciclo que impulsa la adaptación neural e hipertrófica continua.",
+    "dos": [
+      "Calienta completamente antes de la serie principal.",
+      "Realiza las repeticiones lo más explosivamente posible.",
+      "Registra tus récords meticulosamente."
+    ],
+    "donts": [
+      "No hagas repeticiones lentas; la velocidad es clave.",
+      "No hagas esto para cada ejercicio; enfócate en los compuestos principales."
+    ]
+  },
+  "wendler-531": {
+    "name": "5/3/1 de Jim Wendler",
+    "description": "Un sistema de progresión lento y constante basado en ciclos mensuales usando el 90% de tu 1RM.",
+    "long_description": "Uno de los programas de fuerza más populares que existen. Gira en torno a cuatro levantamientos principales (Sentadilla, Peso Muerto, Press de Banca, Press) y usa una progresión de carga ondulada durante 3 o 4 semanas. Enfatiza comenzar ligero y progresar lentamente.",
+    "dos": [
+      "Calcula tu máximo de entrenamiento correctamente (90% del 1RM verdadero).",
+      "Enfócate en la serie PR (la serie final del levantamiento principal).",
+      "Mantén el programa por al menos 6 meses."
+    ],
+    "donts": [
+      "No aumentes el peso más rápido de lo que prescribe el programa.",
+      "No saltes el trabajo de asistencia (pero tampoco exageres)."
+    ]
+  },
+  "madcow-5x5": {
+    "name": "Madcow 5x5",
+    "description": "Un modelo de periodización semanal para quienes se han estancado en la progresión lineal de principiante.",
+    "long_description": "A diferencia de los programas de principiante donde aumentas peso cada entrenamiento, Madcow aumenta peso semanalmente. Utiliza 'series en rampa' donde solo la serie final de 5 es la serie pesada principal.",
+    "dos": [
+      "Sigue la hoja de cálculo/calculadora estrictamente.",
+      "Trata el día ligero (Miércoles) seriamente para la recuperación."
+    ],
+    "donts": [
+      "No subestimes el volumen; te alcanza rápidamente.",
+      "No saltes las semanas de descarga."
+    ]
+  },
+  "phat": {
+    "name": "PHAT",
+    "description": "Entrenamiento Adaptativo de Potencia e Hipertrofia. Combina levantamiento pesado y trabajo de culturismo.",
+    "long_description": "El programa del Dr. Layne Norton. Los primeros dos días de la semana se dividen en días de Potencia de Tren Superior e Inferior. Los últimos tres días son días de 'hipertrofia' de culturismo con más repeticiones y períodos de descanso más cortos.",
+    "dos": [
+      "Mantén los días de potencia pesados y los días de hipertrofia explosivos.",
+      "Gestiona la fatiga; este es un programa de alto volumen."
+    ],
+    "donts": [
+      "No levantes pesado en días de hipertrofia; enfócate en el 'bombeo'.",
+      "No saltes los días de descanso."
+    ]
+  },
+  "smolov": {
+    "name": "Smolov",
+    "description": "Un ciclo de sentadilla ruso muy intenso diseñado para añadir peso significativo a tu máximo.",
+    "long_description": "Dividido en fases (Base, Cambio, Intenso). Requiere hacer sentadilla 4 veces por semana a altos porcentajes. Alto riesgo de lesión pero alta recompensa.",
+    "dos": [
+      "Come y duerme significativamente más de lo usual.",
+      "Estira y usa foam roller diariamente."
+    ],
+    "donts": [
+      "No hagas esto si tienes lesiones existentes.",
+      "No realices otro trabajo pesado de piernas (peso muerto) durante el ciclo Base."
+    ]
+  }
+}

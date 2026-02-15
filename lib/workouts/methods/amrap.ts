@@ -63,6 +63,7 @@ export function amrapApplyResult(args: {
     return { currentWeightKg: config.startWeightKg };
   }
 
-  return { currentWeightKg: state.currentWeightKg + config.incrementKg };
+  const currentWeightKg = isFiniteNumber(state.currentWeightKg) ? state.currentWeightKg : config.startWeightKg;
+  return { currentWeightKg: currentWeightKg + config.incrementKg };
 }
 

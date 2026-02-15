@@ -1,0 +1,47 @@
+{
+  "title": "Apprendre",
+  "tabs": {
+    "exercises": "Exercices",
+    "methods": "Méthodes"
+  },
+  "search": {
+    "placeholder": "Rechercher des exercices...",
+    "placeholderMethods": "Rechercher des méthodes...",
+    "noResults": "Aucun résultat",
+    "tryDifferent": "Essayez un autre terme de recherche"
+  },
+  "filters": {
+    "allTags": "Tous les tags",
+    "equipment": "Équipement",
+    "level": "Niveau",
+    "goal": "Objectif",
+    "clear": "Effacer les filtres"
+  },
+  "exercise": {
+    "overview": "Aperçu",
+    "instructions": "Instructions",
+    "dos": "À Faire",
+    "donts": "À Éviter",
+    "equipment": "Équipement",
+    "tags": "Tags",
+    "level": "Niveau",
+    "tracking": "Suivi",
+    "watchVideo": "Voir la Vidéo",
+    "addToWorkout": "Ajouter à l'Entraînement"
+  },
+  "method": {
+    "overview": "Aperçu",
+    "howItWorks": "Comment ça Marche",
+    "dos": "À Faire",
+    "donts": "À Éviter",
+    "daysPerWeek": "Jours par Semaine",
+    "goal": "Objectif",
+    "level": "Niveau",
+    "startProgram": "Commencer le Programme",
+    "watchVideo": "Voir la Vidéo"
+  },
+  "details": {
+    "daysPerWeek": "{{days}} jours/semaine",
+    "notApplicable": "N/A"
+  }
+}

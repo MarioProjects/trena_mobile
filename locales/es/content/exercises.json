@@ -1,0 +1,132 @@
+{
+  "exercise-deadlift": {
+    "name": "Peso Muerto",
+    "description": "Levantar un peso muerto del suelo. Construye fuerza total del cuerpo.",
+    "long_description": "Involucra los isquiotibiales, glúteos, espalda baja, dorsales y agarre. Es una prueba pura de fuerza que requiere levantar la barra desde el suelo hasta la posición de bloqueo.",
+    "dos": [
+      "Mantén la barra cerca de las espinillas.",
+      "Activa los dorsales antes de tirar."
+    ],
+    "donts": [
+      "No redondees la espalda baja (espalda de gato).",
+      "No hiperextiendas la espalda en la parte superior."
+    ]
+  },
+  "exercise-bench": {
+    "name": "Press de Banca",
+    "description": "El ejercicio principal de empuje del tren superior. Trabaja pecho, hombros y tríceps.",
+    "long_description": "Acostado en un banco, el atleta desenganche el peso, lo baja al pecho y lo empuja hacia arriba. Permite la carga más pesada de la musculatura del tren superior.",
+    "dos": [
+      "Mantén los pies firmemente plantados en el suelo.",
+      "Retrae los omóplatos (júntalos)."
+    ],
+    "donts": [
+      "No abras los codos 90 grados.",
+      "No rebotes la barra en el pecho."
+    ]
+  },
+  "exercise-high-bar-squat": {
+    "name": "Sentadilla Barra Alta",
+    "description": "Una variación de sentadilla con la barra en los trapecios superiores, típicamente más erguida y enfocada en cuádriceps.",
+    "long_description": "Con la barra descansando más alto en los trapecios, el levantador generalmente mantiene un torso más erguido y permite que las rodillas avancen más, aumentando la participación de los cuádriceps. Mantén la trayectoria de la barra vertical sobre el mediopié y controla la profundidad con un refuerzo fuerte.",
+    "dos": [
+      "Mantén el pecho arriba y las costillas abajo con un refuerzo fuerte.",
+      "Deja que las rodillas pasen sobre los dedos y mantén los talones en el suelo."
+    ],
+    "donts": [
+      "No te relajes en la parte inferior; mantente tenso.",
+      "No cambies a los dedos; mantén la presión equilibrada sobre el mediopié."
+    ]
+  },
+  "exercise-low-bar-squat": {
+    "name": "Sentadilla Barra Baja",
+    "description": "Una variación de sentadilla con la barra más baja en la espalda para aprovechar las caderas y la cadena posterior.",
+    "long_description": "Con la barra colocada a través de los deltoides traseros (debajo de los trapecios), el levantador usa un ángulo de torso ligeramente más hacia adelante e impulso de cadera. A menudo permite cargas más pesadas y es común en powerlifting. Mantén un refuerzo rígido y una trayectoria de barra consistente sobre el mediopié.",
+    "dos": [
+      "Crea una plataforma estable en los deltoides traseros y mantén las muñecas neutras.",
+      "Refuerza fuerte y mantén la barra sobre el mediopié."
+    ],
+    "donts": [
+      "No dejes que la barra ruede hacia arriba en tu espalda al ponerte de pie.",
+      "No pierdas la tensión de la espalda superior; colapsa la sentadilla."
+    ]
+  },
+  "exercise-pull-ups": {
+    "name": "Dominadas",
+    "description": "Un tirón vertical con peso corporal enfocado en dorsales, espalda superior y bíceps.",
+    "long_description": "Cuélgate de una barra de dominadas con agarre pronado, luego tira del pecho hacia la barra llevando los codos hacia abajo y atrás. Controla el descenso hasta una suspensión completa. Usa asistencia o bandas si es necesario para mantener repeticiones de calidad.",
+    "dos": [
+      "Comienza cada repetición desde una suspensión controlada y activa los dorsales.",
+      "Piensa 'codos a los bolsillos' para evitar usar demasiado los brazos."
+    ],
+    "donts": [
+      "No hagas kipping o balanceo a menos que estés haciendo un estilo específico de kipping.",
+      "No estires el cuello; mantenlo neutro."
+    ]
+  },
+  "exercise-dips": {
+    "name": "Fondos",
+    "description": "Un movimiento de empuje con peso corporal que construye tríceps y pecho.",
+    "long_description": "Apóyate en barras paralelas, baja con control hasta que los hombros estén cómodamente por debajo de los codos (según lo permita la movilidad), luego empuja hacia arriba hasta el bloqueo. Una ligera inclinación hacia adelante aumenta la participación del pecho; un torso más erguido cambia el énfasis a los tríceps.",
+    "dos": [
+      "Mantén los hombros abajo y estables y usa un rango controlado.",
+      "Bloquea con control en la parte superior."
+    ],
+    "donts": [
+      "No te lances hacia la posición inferior.",
+      "No fuerces la profundidad más allá de un rango cómodo del hombro."
+    ]
+  },
+  "exercise-barbell-row": {
+    "name": "Remo con Barra",
+    "description": "Un tirón horizontal compuesto que construye dorsales, espalda superior y agarre.",
+    "long_description": "Flexiónate en las caderas con espalda plana, luego rema la barra hacia las costillas inferiores/abdomen superior. Controla la excéntrica y mantén el ángulo del torso consistente. Gran equilibrio para el volumen de empuje.",
+    "dos": [
+      "Mantén la espalda plana y refuerza el core.",
+      "Tira los codos hacia atrás y aprieta la espalda superior."
+    ],
+    "donts": [
+      "No uses excesivo balanceo corporal para mover la carga.",
+      "No redondees la espalda baja durante la flexión."
+    ]
+  },
+  "exercise-running": {
+    "name": "Correr",
+    "description": "Una actividad cardiovascular fundamental para resistencia, salud y acondicionamiento.",
+    "long_description": "Corre a un ritmo estable fácil para base aeróbica, o usa intervalos para acondicionamiento. Mantén una postura alta, ligera inclinación hacia adelante y pasos rápidos y ligeros. Progresa el volumen gradualmente para reducir el riesgo de lesiones.",
+    "dos": [
+      "Aumenta el volumen gradualmente (regla del 10% como guía).",
+      "Mantén una cadencia que se sienta rápida y ligera."
+    ],
+    "donts": [
+      "No aumentes la intensidad y el volumen al mismo tiempo.",
+      "No ignores el dolor persistente; ajusta y recupérate."
+    ]
+  },
+  "exercise-push-ups": {
+    "name": "Flexiones",
+    "description": "Un ejercicio fundamental de empuje con peso corporal para pecho, hombros y tríceps.",
+    "long_description": "Desde una posición de plancha con manos bajo los hombros, baja el pecho hacia el suelo manteniendo el cuerpo rígido, luego empuja hacia arriba. Variaciones (inclinado, declinado, con peso) ajustan la dificultad. Excelente para volumen y práctica de técnica.",
+    "dos": [
+      "Mantén una línea recta de la cabeza a los talones y refuerza el core.",
+      "Usa rango completo de movimiento con tempo controlado."
+    ],
+    "donts": [
+      "No dejes que las caderas caigan o se eleven.",
+      "No abras los codos excesivamente; mantén un ángulo cómodo."
+    ]
+  },
+  "exercise-rdl": {
+    "name": "Peso Muerto Rumano (RDL)",
+    "description": "Un movimiento de bisagra de cadera comenzando desde arriba hacia abajo, enfocado en el estiramiento.",
+    "long_description": "Comienza de pie con la barra. Empuja las caderas hacia atrás manteniendo las piernas ligeramente flexionadas pero rígidas. Baja la barra a lo largo de las espinillas hasta sentir un estiramiento profundo en los isquiotibiales, luego empuja las caderas hacia adelante para ponerte de pie.",
+    "dos": [
+      "Mantén la barra en contacto con las piernas.",
+      "Enfócate en empujar las caderas hacia atrás, no en inclinarte."
+    ],
+    "donts": [
+      "No redondees la espalda baja.",
+      "No bajes los pesos más allá de tu límite de flexibilidad."
+    ]
+  }
+}

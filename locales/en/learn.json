@@ -1,0 +1,47 @@
+{
+  "title": "Learn",
+  "tabs": {
+    "exercises": "Exercises",
+    "methods": "Methods"
+  },
+  "search": {
+    "placeholder": "Search exercises...",
+    "placeholderMethods": "Search methods...",
+    "noResults": "No results found",
+    "tryDifferent": "Try a different search term"
+  },
+  "filters": {
+    "allTags": "All tags",
+    "equipment": "Equipment",
+    "level": "Level",
+    "goal": "Goal",
+    "clear": "Clear filters"
+  },
+  "exercise": {
+    "overview": "Overview",
+    "instructions": "Instructions",
+    "dos": "Do's",
+    "donts": "Don'ts",
+    "equipment": "Equipment",
+    "tags": "Tags",
+    "level": "Level",
+    "tracking": "Tracking",
+    "watchVideo": "Watch Video",
+    "addToWorkout": "Add to Workout"
+  },
+  "method": {
+    "overview": "Overview",
+    "howItWorks": "How It Works",
+    "dos": "Do's",
+    "donts": "Don'ts",
+    "daysPerWeek": "Days per Week",
+    "goal": "Goal",
+    "level": "Level",
+    "startProgram": "Start Program",
+    "watchVideo": "Watch Video"
+  },
+  "details": {
+    "daysPerWeek": "{{days}} days/week",
+    "notApplicable": "N/A"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "title": "Perfil del Atleta",
+  "memberSince": "Miembro desde {{date}}",
+  "loggedInVia": "Conectado vía {{method}}",
+  "sections": {
+    "accountSettings": "Configuración de Cuenta"
+  },
+  "settings": {
+    "appearance": {
+      "title": "Apariencia",
+      "subtitle": {
+        "dark": "Tema oscuro",
+        "monoBlue": "Tema Mono Azul"
+      },
+      "options": {
+        "dark": "Oscuro",
+        "monoBlue": "Mono Azul"
+      },
+      "selectTitle": "Seleccionar Apariencia"
+    },
+    "language": {
+      "title": "Idioma",
+      "subtitle": "{{language}}",
+      "options": {
+        "system": "Predeterminado del Sistema",
+        "en": "English",
+        "es": "Español",
+        "fr": "Français"
+      },
+      "selectTitle": "Seleccionar Idioma"
+    },
+    "notifications": {
+      "title": "Recordatorios de Entrenamiento",
+      "subtitle": "Notificar cuando un plan esté pendiente"
+    },
+    "haptics": {
+      "title": "Retroalimentación Háptica",
+      "subtitle": "Vibrar en interacciones"
+    }
+  },
+  "avatar": {
+    "changeTitle": "Cambiar Foto de Perfil",
+    "takePhoto": "Tomar Foto",
+    "chooseGallery": "Elegir de la Galería",
+    "permissionRequired": "Permiso requerido",
+    "permissionMessage": "Necesitamos acceso a tu {{source}} para cambiar tu foto de perfil.",
+    "permissionCamera": "cámara",
+    "permissionGallery": "galería",
+    "selectionError": "Error de selección",
+    "uploadFailed": "Error al subir"
+  },
+  "auth": {
+    "logOut": "Cerrar Sesión",
+    "loggingOut": "Cerrando Sesión…",
+    "signOutFailed": "Error al cerrar sesión",
+    "loginMethods": {
+      "demo": "Demo",
+      "google": "Google",
+      "email": "Email (OTP)",
+      "unknown": "Desconocido"
+    }
+  },
+  "alerts": {
+    "notificationsDisabled": {
+      "title": "Notificaciones Desactivadas",
+      "message": "Por favor activa los permisos de notificación en la configuración de tu dispositivo para recibir recordatorios de entrenamiento."
+    }
+  }
+}

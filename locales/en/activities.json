@@ -1,0 +1,101 @@
+{
+  "title": "Activities",
+  "tabs": {
+    "sessions": "Sessions",
+    "programs": "Programs",
+    "templates": "Templates"
+  },
+  "sections": {
+    "todayWorkouts": "Today workouts",
+    "yourWorkouts": "Your workouts",
+    "futureWorkouts": "Future workouts",
+    "recentWorkouts": "Recent workouts",
+    "searchResults": "Search results"
+  },
+  "status": {
+    "pending": "PENDING",
+    "inProgress": "IN PROGRESS",
+    "done": "DONE",
+    "cancelled": "CANCELLED"
+  },
+  "statusAction": {
+    "pending": "Pending",
+    "inProgress": "In progress",
+    "done": "Done",
+    "cancelled": "Cancelled",
+    "modifyStatus": "Modify status"
+  },
+  "workout": {
+    "startWorkout": "Start workout",
+    "rename": "Rename Workout",
+    "duplicate": "Duplicate",
+    "delete": "Delete",
+    "noWorkoutsYet": "No workouts yet. Start your first session to see it here.",
+    "noWorkoutsToday": "No workouts logged today.",
+    "noFutureWorkouts": "No future workouts.",
+    "noRecentWorkouts": "No recent workouts.",
+    "noWorkoutsFound": "No workouts found",
+    "noWorkoutsFoundMessage": "No workouts match your current filters. Try adjusting or clearing your filters to see more results.",
+    "exerciseCount": "{{count}} exercise",
+    "exerciseCountPlural": "{{count}} exercises"
+  },
+  "session": {
+    "start": "Start Session",
+    "continue": "Continue",
+    "finish": "Finish",
+    "discard": "Discard",
+    "pause": "Pause",
+    "resume": "Resume",
+    "addExercise": "Add Exercise",
+    "addSet": "Add Set",
+    "removeSet": "Remove Set",
+    "notes": "Notes",
+    "timer": "Rest Timer",
+    "duration": "Duration",
+    "totalVolume": "Total Volume"
+  },
+  "set": {
+    "warmup": "Warmup",
+    "working": "Working",
+    "dropset": "Drop Set",
+    "failure": "To Failure",
+    "reps": "Reps",
+    "weight": "Weight",
+    "time": "Time",
+    "distance": "Distance",
+    "completed": "Completed"
+  },
+  "program": {
+    "start": "Start Program",
+    "active": "Active",
+    "completed": "Completed",
+    "weeks": "{{count}} weeks",
+    "daysPerWeek": "{{count}} days/week"
+  },
+  "template": {
+    "create": "Create Template",
+    "edit": "Edit Template",
+    "delete": "Delete Template",
+    "use": "Use Template",
+    "exercises": "{{count}} exercises"
+  },
+  "history": {
+    "title": "History",
+    "noHistory": "No workout history yet",
+    "viewAll": "View All"
+  },
+  "empty": {
+    "sessions": {
+      "title": "No sessions yet",
+      "subtitle": "Start your first workout session"
+    },
+    "programs": {
+      "title": "No active programs",
+      "subtitle": "Browse methods to start a program"
+    },
+    "templates": {
+      "title": "No templates yet",
+      "subtitle": "Create a template from your workouts"
+    }
+  }
+}

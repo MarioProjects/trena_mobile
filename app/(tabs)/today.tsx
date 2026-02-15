@@ -1,5 +1,6 @@
 import { router, useFocusEffect } from 'expo-router';
 import React, { useCallback, useMemo, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
@@ -202,6 +203,7 @@ function computeWorkoutStreakWeeks(completed: Array<Pick<WorkoutSessionRow, 'end
 }
 
 export default function TodayScreen() {
+  const { t } = useTranslation('today');
   const { colors } = useTrenaTheme();
   const haptics = useHaptics();
   const styles = useMemo(() => createStyles(colors), [colors]);
@@ -270,8 +272,8 @@ export default function TodayScreen() {
         kind: 'in_progress' as const,
         session: derived.inProgress,
         title: derived.inProgress.title,
-        subtitle: 'In progress',
-        cta: 'Continue workout',
+        subtitle: t('workout.inProgress'),
+        cta: t('workout.continueWorkout'),
         onPress: () => openSessionFromToday(derived.inProgress!.id),
       };
     }
@@ -280,41 +282,41 @@ export default function TodayScreen() {
         kind: 'scheduled' as const,
         session: derived.nextScheduled,
         title: derived.nextScheduled.title,
-        subtitle: `Scheduled • ${formatWhen(derived.nextScheduled.started_at)}`,
-        cta: 'Open workout',
+        subtitle: `${t('workout.scheduled')} • ${formatWhen(derived.nextScheduled.started_at)}`,
+        cta: t('workout.openWorkout'),
         onPress: () => openSessionFromToday(derived.nextScheduled!.id),
       };
     }
     return {
       kind: 'none' as const,
       session: null,
-      title: 'Start a workout',
-      subtitle: derived.total === 0 ? 'Your first one can be simple.' : 'Ready when you are.',
-      cta: 'Start workout',
+      title: t('workout.startAWorkout'),
+      subtitle: derived.total === 0 ? t('workout.yourFirstOne') : t('workout.readyWhenYouAre'),
+      cta: t('workout.startWorkout'),
       onPress: () => {
         haptics.light();
         router.push('/activities/start' as any);
       },
     };
-  }, [derived.inProgress, derived.nextScheduled, derived.total, openSessionFromToday, haptics]);
+  }, [derived.inProgress, derived.nextScheduled, derived.total, openSessionFromToday, haptics, t]);
 
   return (
     <SafeAreaView style={styles.safe}>
       <ScrollView contentContainerStyle={styles.container} showsVerticalScrollIndicator={false}>
-        <Text style={styles.title}>Today</Text>
+        <Text style={styles.title}>{t('title')}</Text>
 
         {isLoading ? (
           <TodaySkeleton />
         ) : error ? (
           <View style={styles.notice}>
-            <Text style={styles.noticeTitle}>Couldn’t load Today</Text>
+            <Text style={styles.noticeTitle}>{t('errors.couldntLoad')}</Text>
             <Text style={styles.body}>{error}</Text>
             <Pressable
               accessibilityRole="button"
               onPress={load}
               style={({ pressed }) => [styles.secondaryButton, pressed && styles.pressed]}
             >
-              <Text style={styles.secondaryButtonText}>Try again</Text>
+              <Text style={styles.secondaryButtonText}>{t('errors.tryAgain')}</Text>
             </Pressable>
           </View>
         ) : (
@@ -323,26 +325,26 @@ export default function TodayScreen() {
               <View style={[styles.card, { backgroundColor: colors.tertiary }]}>
                 <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4 }}>
                   <CalendarIcon size={14} color={colors.onTertiary} />
-                  <Text style={[styles.cardLabel, styles.cardTextOnTertiary]}>Workouts</Text>
+                  <Text style={[styles.cardLabel, styles.cardTextOnTertiary]}>{t('stats.workouts')}</Text>
                 </View>
                 <Text style={[styles.cardValue, styles.cardTextOnTertiary]}>{derived.workoutsThisWeek}</Text>
-                <Text style={[styles.cardHint, styles.cardTextOnTertiary]}>this week</Text>
+                <Text style={[styles.cardHint, styles.cardTextOnTertiary]}>{t('stats.thisWeek')}</Text>
               </View>
               <View style={[styles.card, { backgroundColor: colors.secondary }]}>
                 <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4 }}>
                   <FireIcon size={14} color={colors.onSecondary} />
-                  <Text style={[styles.cardLabel, styles.cardTextOnSecondary]}>Streak</Text>
+                  <Text style={[styles.cardLabel, styles.cardTextOnSecondary]}>{t('stats.streak')}</Text>
                 </View>
                 <Text style={[styles.cardValue, styles.cardTextOnSecondary]}>{derived.streakWeeks}</Text>
                 <Text style={[styles.cardHint, styles.cardTextOnSecondary]}>
-                  week{derived.streakWeeks === 1 ? '' : 's'}
+                  {derived.streakWeeks === 1 ? t('stats.week') : t('stats.weeks')}
                 </Text>
               </View>
             </View>
 
             <View style={styles.nextUpCard}>
               <View style={styles.nextUpHeaderRow}>
-                <Text style={styles.nextUpEyebrow}>Next up</Text>
+                <Text style={styles.nextUpEyebrow}>{t('sections.upNext')}</Text>
                 <View
                   style={[
                     styles.nextUpBadge,
