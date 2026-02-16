@@ -703,7 +703,7 @@
     "level": "All levels",
     "days_per_week": "N/A",
     "goal": "Rear Delts & Posture",
-    "description": "A cable exercise for the rear deltoids and rotater cuff.",
+    "description": "A cable exercise for the rear deltoids and rotator cuff.",
     "long_description": "Set pulley to face height. Pull the rope towards your face/forehead, separating the hands and driving elbows back and externally rotating the shoulders. Crucial for shoulder health.",
     "equipment": ["Cable Machine"],
     "dos": [
@@ -863,7 +863,7 @@
     "equipment": ["Barbell", "Bench"],
     "dos": [
       "Do chin tuck to keep spine neutral.",
-      "Do forcefuly squeeze glutes at the top."
+      "Do forcefully squeeze glutes at the top."
     ],
     "donts": [
       "Don't hyperextend your lower back.",
@@ -892,7 +892,7 @@
       "Don't hunch over the handlebars excessively.",
       "Don't bounce in the saddle at high rpm."
     ],
-    "tags": ["Cardio", "Endurance", " legs"],
+    "tags": ["Cardio", "Endurance", "Legs"],
     "tracking": {
       "type": "distance_time",
       "distanceUnit": "km"
@@ -1153,7 +1153,7 @@
     "long_description": "Position yourself in the machine with shoulder pads resting on your shoulders. Lower down until knees are at 90 degrees or less, then drive back up. Excellent for quad development.",
     "equipment": ["Hack Squat Machine"],
     "dos": [
-      "Do keeping your back flat against the pad.",
+      "Do keep your back flat against the pad.",
       "Do place feet to emphasize quads (lower) or glutes (higher)."
     ],
     "donts": [
@@ -1539,7 +1539,7 @@
     ],
     "donts": [
       "Don't bounce elbows off the floor.",
-      "Don't loose tension at the bottom."
+      "Don't lose tension at the bottom."
     ],
     "tags": ["Push", "Triceps", "Chest", "Barbell"],
     "image": "assets/images/mock.webp",
@@ -1624,7 +1624,7 @@
       "Do keep elbows high."
     ],
     "donts": ["Don't round your back.", "Don't let the bar slide forward."],
-    "tags": ["Legs", "Quad", "Core", "Old School"],
+    "tags": ["Legs", "Quads", "Core", "Old School"],
     "image": "assets/images/mock.webp",
     "videoUrl": "",
     "isFavorite": false
@@ -1982,8 +1982,8 @@
     "long_description": "Start in plank. Drive one knee to chest, then switch rapidly. Keeps core under tension while elevating heart rate.",
     "equipment": ["Bodyweight"],
     "dos": ["Do keep hips stable and low.", "Do keep shoulders over wrists."],
-    "donts": ["Don't bounce hips up and down.", "Don't breath."],
-    "tags": ["Core", "Cardio", "HITT"],
+    "donts": ["Don't bounce hips up and down.", "Don't breathe."],
+    "tags": ["Core", "Cardio", "HIIT"],
     "tracking": {
       "type": "interval_time"
     },
@@ -2006,7 +2006,7 @@
       "Do use 25lb plates for better range of motion."
     ],
     "donts": [
-      "Don't jerky the weight with your legs.",
+      "Don't jerk the weight with your legs.",
       "Don't round lower back."
     ],
     "tags": ["Pull", "Back", "Thickness"],
@@ -2082,7 +2082,7 @@
     "long_description": "Hold a pushup position (on hands or elbows). Keep body in a straight line. Resists gravity and builds endurance.",
     "equipment": ["Bodyweight"],
     "dos": ["Do squeeze glutes and quads.", "Do push floor away with elbows."],
-    "donts": ["Don't promote hips too high.", "Don't sag hips low."],
+    "donts": ["Don't raise hips too high.", "Don't sag hips low."],
     "tags": ["Core", "Stability", "Abs"],
     "tracking": {
       "type": "interval_time"
@@ -2187,6 +2187,650 @@
       "Don't use a box that is too high (shin scrape risk)."
     ],
     "tags": ["Plyometrics", "Legs", "Power"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-squat-jump",
+    "name": "Squat Jump",
+    "type": "exercise",
+    "level": "Beginner-Intermediate",
+    "days_per_week": "N/A",
+    "goal": "Explosive Leg Power",
+    "description": "A bodyweight jump from a squat position to build lower-body explosiveness.",
+    "long_description": "Start from an athletic squat stance, descend under control, then jump vertically as explosively as possible. Land softly and reset before the next rep. Useful as a primer for Olympic lifting and sprint performance.",
+    "equipment": ["Bodyweight"],
+    "dos": [
+      "Do keep your torso braced and knees tracking over toes.",
+      "Do land quietly and absorb force with hips and knees."
+    ],
+    "donts": [
+      "Don't collapse knees inward on takeoff or landing.",
+      "Don't chase height with sloppy landings."
+    ],
+    "tags": ["Plyometrics", "Legs", "Power"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-overhead-squat",
+    "name": "Overhead Squat",
+    "type": "exercise",
+    "level": "Advanced",
+    "days_per_week": "N/A",
+    "goal": "Mobility, Stability, and Technique",
+    "description": "A squat performed with the barbell locked overhead in a wide snatch grip.",
+    "long_description": "Hold the bar overhead with active shoulders and a stable trunk, then squat to full depth while keeping the bar over midfoot. Demands thoracic mobility, ankle mobility, and precise balance. Commonly used to improve snatch receiving positions.",
+    "equipment": ["Barbell", "Bumper Plates"],
+    "dos": [
+      "Do keep elbows locked and shoulders active throughout.",
+      "Do maintain the bar directly over your midfoot."
+    ],
+    "donts": [
+      "Don't let the bar drift forward of your base.",
+      "Don't sacrifice depth by losing trunk rigidity."
+    ],
+    "tags": ["Olympic", "Squat", "Mobility", "Stability"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-high-pull",
+    "name": "High Pull",
+    "type": "exercise",
+    "level": "Intermediate-Advanced",
+    "days_per_week": "N/A",
+    "goal": "Explosive Extension",
+    "description": "A powerful pull emphasizing hip extension and upward bar speed.",
+    "long_description": "From the floor or hang, extend violently through hips, knees, and ankles, then guide elbows high and outside. High pulls build timing and power for clean and snatch derivatives without the catch.",
+    "equipment": ["Barbell", "Bumper Plates"],
+    "dos": [
+      "Do finish full extension before pulling the elbows up.",
+      "Do keep the bar close to your body."
+    ],
+    "donts": [
+      "Don't reverse-curl the bar with early arm bend.",
+      "Don't jump forward or loop the bar out."
+    ],
+    "tags": ["Olympic", "Pull", "Power"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-muscle-snatch",
+    "name": "Muscle Snatch",
+    "type": "exercise",
+    "level": "Intermediate",
+    "days_per_week": "N/A",
+    "goal": "Snatch Technique",
+    "description": "A snatch variation without rebending into a receiving squat.",
+    "long_description": "Pull the bar from floor or hang and finish directly to locked overhead using upper-back and shoulder turnover. The movement reinforces bar path, turnover, and active overhead control.",
+    "equipment": ["Barbell", "Bumper Plates"],
+    "dos": [
+      "Do keep the bar close and punch to a stable lockout.",
+      "Do stay tall and finish extension before turnover."
+    ],
+    "donts": [
+      "Don't dip under the bar into an overhead squat.",
+      "Don't let the bar crash behind your head."
+    ],
+    "tags": ["Olympic", "Snatch", "Technique"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-muscle-clean",
+    "name": "Strict Muscle Clean",
+    "type": "exercise",
+    "level": "Intermediate",
+    "days_per_week": "N/A",
+    "goal": "Clean Technique",
+    "description": "A clean variation with no squat catch, emphasizing pull and turnover.",
+    "long_description": "Pull the bar from floor or hang and rotate elbows through to the front rack without dropping under. This teaches upper-body contribution, turnover timing, and front rack discipline.",
+    "equipment": ["Barbell", "Bumper Plates"],
+    "dos": [
+      "Do keep elbows high and outside before turnover.",
+      "Do snap elbows fast into a secure front rack."
+    ],
+    "donts": [
+      "Don't ride the bar down into a squat catch.",
+      "Don't let wrists collapse in the rack."
+    ],
+    "tags": ["Olympic", "Clean", "Technique"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-clean",
+    "name": "Clean",
+    "type": "exercise",
+    "level": "Advanced",
+    "days_per_week": "N/A",
+    "goal": "Explosive Power",
+    "description": "Olympic lift moving the bar from floor to front rack in one continuous movement.",
+    "long_description": "Drive from the floor with a strong first pull, transition into powerful extension, then receive the bar in a front squat and stand. It is the first phase of the clean and jerk and a major total-body power builder.",
+    "equipment": ["Barbell", "Bumper Plates"],
+    "dos": [
+      "Do keep a consistent start position and strong brace.",
+      "Do receive with fast elbows and stable front rack."
+    ],
+    "donts": [
+      "Don't yank with the arms off the floor.",
+      "Don't crash the bar onto your shoulders."
+    ],
+    "tags": ["Olympic", "Clean", "Power", "Full Body"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-jerk",
+    "name": "Jerk",
+    "type": "exercise",
+    "level": "Advanced",
+    "days_per_week": "N/A",
+    "goal": "Overhead Power",
+    "description": "Olympic movement driving the bar from front rack to locked overhead.",
+    "long_description": "Use an upright dip and explosive drive from the legs to launch the bar overhead, then receive in split or power stance with stable lockout. Teaches force transfer, timing, and overhead control.",
+    "equipment": ["Barbell", "Bumper Plates"],
+    "dos": [
+      "Do keep the dip vertical with torso upright.",
+      "Do lock elbows aggressively and recover under control."
+    ],
+    "donts": [
+      "Don't let the dip drift forward onto the toes.",
+      "Don't press the bar slowly instead of driving and receiving."
+    ],
+    "tags": ["Olympic", "Jerk", "Power", "Overhead"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-push-press",
+    "name": "Push Press",
+    "type": "exercise",
+    "level": "Intermediate",
+    "days_per_week": "N/A",
+    "goal": "Overhead Strength and Power",
+    "description": "An overhead press assisted by a shallow dip and leg drive.",
+    "long_description": "Start from front rack, dip straight down, then drive explosively and finish the press overhead without rebending to catch. Excellent bridge between strict press and jerk mechanics.",
+    "equipment": ["Barbell", "Rack"],
+    "dos": [
+      "Do keep dip-and-drive vertical and controlled.",
+      "Do finish with head through and stacked lockout."
+    ],
+    "donts": [
+      "Don't turn it into a push jerk with a second knee bend.",
+      "Don't lose core tension during the drive."
+    ],
+    "tags": ["Olympic", "Press", "Shoulders", "Power"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-power-clean",
+    "name": "Power Clean",
+    "type": "exercise",
+    "level": "Intermediate-Advanced",
+    "days_per_week": "N/A",
+    "goal": "Explosive Power",
+    "description": "A clean received above parallel rather than in a full front squat.",
+    "long_description": "Pull from floor or hang with speed and receive in a partial squat with fast elbows. Great for athletic power development and clean progression work.",
+    "equipment": ["Barbell", "Bumper Plates"],
+    "dos": [
+      "Do finish extension fully before pulling under.",
+      "Do catch with active feet and solid front rack."
+    ],
+    "donts": [
+      "Don't jump the feet excessively wide on the catch.",
+      "Don't let elbows stay low in reception."
+    ],
+    "tags": ["Olympic", "Clean", "Power"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-power-snatch",
+    "name": "Power Snatch",
+    "type": "exercise",
+    "level": "Intermediate-Advanced",
+    "days_per_week": "N/A",
+    "goal": "Speed and Power",
+    "description": "A snatch received above parallel for speed-focused training.",
+    "long_description": "Accelerate the bar from floor or hang and receive overhead in a partial squat. Reinforces aggressive extension and fast turnover with lower technical demand than full snatch.",
+    "equipment": ["Barbell", "Bumper Plates"],
+    "dos": [
+      "Do keep the bar close and punch up to lockout.",
+      "Do stabilize before standing tall."
+    ],
+    "donts": [
+      "Don't press out unstable catches.",
+      "Don't let shoulders relax overhead."
+    ],
+    "tags": ["Olympic", "Snatch", "Power"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-hang-clean",
+    "name": "Hang Clean",
+    "type": "exercise",
+    "level": "Intermediate",
+    "days_per_week": "N/A",
+    "goal": "Second Pull Development",
+    "description": "A clean variation starting from above the floor (hang position).",
+    "long_description": "Begin from high or low hang and focus on patience over the bar before explosive extension. Excellent for teaching power position and timing into the front rack catch.",
+    "equipment": ["Barbell", "Bumper Plates"],
+    "dos": [
+      "Do stay balanced over midfoot before extension.",
+      "Do keep chest up and receive with high elbows."
+    ],
+    "donts": [
+      "Don't rush the pull from the hang.",
+      "Don't swing the bar away from your thighs."
+    ],
+    "tags": ["Olympic", "Clean", "Technique"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-hang-snatch",
+    "name": "Hang Snatch",
+    "type": "exercise",
+    "level": "Intermediate",
+    "days_per_week": "N/A",
+    "goal": "Snatch Timing and Speed",
+    "description": "A snatch variation performed from a hang start.",
+    "long_description": "Start from high or low hang, maintain tension through the posterior chain, then explode into a fast turnover and overhead receive. Great for snatch rhythm and bar path practice.",
+    "equipment": ["Barbell", "Bumper Plates"],
+    "dos": [
+      "Do keep lats engaged to guide a close bar path.",
+      "Do attack the turnover and stabilize overhead."
+    ],
+    "donts": [
+      "Don't cut extension short with early arm pull.",
+      "Don't receive with soft or unlocked elbows."
+    ],
+    "tags": ["Olympic", "Snatch", "Technique"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-snatch-pull",
+    "name": "Snatch Pull",
+    "type": "exercise",
+    "level": "Intermediate-Advanced",
+    "days_per_week": "N/A",
+    "goal": "Snatch Pulling Strength",
+    "description": "A pull variation for snatch strength and bar trajectory without receiving overhead.",
+    "long_description": "Perform the snatch pull from floor with full extension and elbows high and outside, but do not turn over into the catch. Useful for loading posterior chain and refining snatch mechanics.",
+    "equipment": ["Barbell", "Bumper Plates"],
+    "dos": [
+      "Do maintain snatch positions from floor through extension.",
+      "Do finish tall with balance over midfoot."
+    ],
+    "donts": [
+      "Don't overlean back at the top.",
+      "Don't arm-pull early off the floor."
+    ],
+    "tags": ["Olympic", "Snatch", "Pull", "Strength"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-clean-pull",
+    "name": "Clean Pull",
+    "type": "exercise",
+    "level": "Intermediate-Advanced",
+    "days_per_week": "N/A",
+    "goal": "Clean Pulling Strength",
+    "description": "A clean-specific pull for force production and bar path quality.",
+    "long_description": "Lift with clean mechanics through full extension but skip the front rack catch. Typically loaded heavier than the clean to build positional strength and speed in the pull.",
+    "equipment": ["Barbell", "Bumper Plates"],
+    "dos": [
+      "Do keep shoulders over the bar through the first pull.",
+      "Do drive vertically and finish with strong extension."
+    ],
+    "donts": [
+      "Don't hitch or bang the bar forward off the thighs.",
+      "Don't cut extension short."
+    ],
+    "tags": ["Olympic", "Clean", "Pull", "Strength"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-split-jerk",
+    "name": "Split Jerk",
+    "type": "exercise",
+    "level": "Advanced",
+    "days_per_week": "N/A",
+    "goal": "Max Overhead Lift",
+    "description": "The most common jerk style, receiving the bar in a split stance.",
+    "long_description": "Drive the bar from front rack and split into a long, stable lunge to receive overhead. Recover front foot back halfway, then rear foot forward to finish. Enables maximal loads by lowering body under the bar.",
+    "equipment": ["Barbell", "Bumper Plates"],
+    "dos": [
+      "Do keep torso vertical and front shin close to vertical in catch.",
+      "Do recover feet in the correct sequence with control."
+    ],
+    "donts": [
+      "Don't land with feet too narrow to stabilize overhead.",
+      "Don't relax lockout before full recovery."
+    ],
+    "tags": ["Olympic", "Jerk", "Overhead", "Power"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-press-in-split",
+    "name": "Press in Split",
+    "type": "exercise",
+    "level": "Intermediate",
+    "days_per_week": "N/A",
+    "goal": "Jerk Stability and Positioning",
+    "description": "A strict press performed from a split stance to reinforce jerk receiving mechanics.",
+    "long_description": "Set the feet in your jerk split and press overhead under control without leg drive. This builds trunk stiffness, shoulder stability, and confidence in split alignment for jerk work.",
+    "equipment": ["Barbell"],
+    "dos": [
+      "Do keep front foot flat and back heel lifted with balanced pressure.",
+      "Do maintain a rigid trunk and active lockout."
+    ],
+    "donts": [
+      "Don't shorten the split excessively.",
+      "Don't twist your torso during the press."
+    ],
+    "tags": ["Olympic", "Jerk", "Technique", "Stability"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-push-jerk",
+    "name": "Push Jerk",
+    "type": "exercise",
+    "level": "Intermediate-Advanced",
+    "days_per_week": "N/A",
+    "goal": "Jerk Timing and Power",
+    "description": "A jerk variation received in a partial squat with feet in line.",
+    "long_description": "Dip and drive from front rack, then quickly rebend the knees to receive overhead without splitting the feet. Push jerk teaches aggressive lockout timing and confidence under the bar.",
+    "equipment": ["Barbell", "Bumper Plates"],
+    "dos": [
+      "Do keep the dip vertical and torso stacked.",
+      "Do punch into lockout as you rebend under the bar."
+    ],
+    "donts": [
+      "Don't press slowly through the sticking point.",
+      "Don't let knees collapse inward on the receive."
+    ],
+    "tags": ["Olympic", "Jerk", "Power", "Overhead"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-power-jerk",
+    "name": "Power Jerk",
+    "type": "exercise",
+    "level": "Advanced",
+    "days_per_week": "N/A",
+    "goal": "Vertical Drive and Overhead Speed",
+    "description": "A jerk variation where feet move out to a wider squat stance in the catch.",
+    "long_description": "From front rack, perform an upright dip and aggressive drive, then drop into a power stance to receive overhead with locked elbows. Power jerk emphasizes vertical force and fast turnover under load.",
+    "equipment": ["Barbell", "Bumper Plates"],
+    "dos": [
+      "Do drive straight up and receive with active shoulders.",
+      "Do keep heels grounded as you stabilize the catch."
+    ],
+    "donts": [
+      "Don't drift forward in the dip-and-drive.",
+      "Don't catch with soft elbows."
+    ],
+    "tags": ["Olympic", "Jerk", "Overhead", "Power"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-jerk-dip-squat",
+    "name": "Jerk Dip Squat",
+    "type": "exercise",
+    "level": "Beginner-Intermediate",
+    "days_per_week": "N/A",
+    "goal": "Dip Mechanics and Front Rack Stability",
+    "description": "A controlled dip drill to pattern upright jerk mechanics.",
+    "long_description": "With the bar in front rack, perform shallow controlled dips while keeping torso vertical and balance over midfoot. This drill reinforces consistent jerk rhythm and prevents forward dumping.",
+    "equipment": ["Barbell", "Rack"],
+    "dos": [
+      "Do keep chest up and elbows stable in front rack.",
+      "Do dip straight down with equal pressure through the foot."
+    ],
+    "donts": [
+      "Don't let the hips shoot back.",
+      "Don't collapse your rack position during the dip."
+    ],
+    "tags": ["Olympic", "Jerk", "Technique", "Drill"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-jerk-drive",
+    "name": "Jerk Drive",
+    "type": "exercise",
+    "level": "Intermediate",
+    "days_per_week": "N/A",
+    "goal": "Leg Drive for Jerk",
+    "description": "A jerk drill emphasizing forceful dip-and-drive without receiving under the bar.",
+    "long_description": "From front rack, perform a controlled dip and explosive leg drive to transfer force into the bar, finishing tall without dropping under. Useful for teaching power transfer and timing before full jerk variations.",
+    "equipment": ["Barbell", "Rack"],
+    "dos": [
+      "Do keep your heels connected as you drive vertically.",
+      "Do maintain a rigid trunk and stable front rack."
+    ],
+    "donts": [
+      "Don't rebound forward onto your toes.",
+      "Don't turn the drill into a push press."
+    ],
+    "tags": ["Olympic", "Jerk", "Power", "Drill"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-snatch-balance",
+    "name": "Snatch Balance",
+    "type": "exercise",
+    "level": "Advanced",
+    "days_per_week": "N/A",
+    "goal": "Overhead Receiving Speed",
+    "description": "A snatch drill where the lifter drives and drops under the bar into an overhead squat.",
+    "long_description": "Start with the bar on the upper back in snatch grip, dip and drive, then aggressively drop into overhead squat lockout. Snatch balance improves confidence and speed in receiving heavy snatches.",
+    "equipment": ["Barbell", "Bumper Plates", "Rack"],
+    "dos": [
+      "Do punch hard to locked elbows as you descend.",
+      "Do stay stacked with bar over midfoot in the bottom."
+    ],
+    "donts": [
+      "Don't press the bar out after a late lockout.",
+      "Don't lose upper-back tension in the catch."
+    ],
+    "tags": ["Olympic", "Snatch", "Technique", "Overhead"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-tall-snatch",
+    "name": "Tall Snatch",
+    "type": "exercise",
+    "level": "Intermediate",
+    "days_per_week": "N/A",
+    "goal": "Turnover Speed",
+    "description": "A snatch drill from full extension focusing on pulling under quickly.",
+    "long_description": "Start standing tall (often from high hang on toes) and pull under to receive overhead with minimal upward bar momentum. Tall snatch teaches quick elbows, active feet, and confident receiving positions.",
+    "equipment": ["Barbell", "Bumper Plates"],
+    "dos": [
+      "Do keep the bar close and move yourself under quickly.",
+      "Do lock out hard and stabilize overhead before standing."
+    ],
+    "donts": [
+      "Don't hinge excessively or add a big jump.",
+      "Don't receive with bent elbows."
+    ],
+    "tags": ["Olympic", "Snatch", "Technique", "Drill"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-tall-clean",
+    "name": "Tall Clean",
+    "type": "exercise",
+    "level": "Intermediate",
+    "days_per_week": "N/A",
+    "goal": "Fast Elbow Turnover",
+    "description": "A clean drill from extension emphasizing rapid pull-under and front-rack speed.",
+    "long_description": "Start tall with little to no dip and rotate elbows fast to receive in front rack. Tall clean removes much of the pull to focus on timing and aggressive turnover under the bar.",
+    "equipment": ["Barbell", "Bumper Plates"],
+    "dos": [
+      "Do keep the bar close and pull yourself under.",
+      "Do whip elbows through to a secure rack."
+    ],
+    "donts": [
+      "Don't reverse curl the bar with the arms.",
+      "Don't catch with low elbows."
+    ],
+    "tags": ["Olympic", "Clean", "Technique", "Drill"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-snatch-deadlift",
+    "name": "Snatch Deadlift",
+    "type": "exercise",
+    "level": "Beginner-Intermediate",
+    "days_per_week": "N/A",
+    "goal": "Snatch Start Strength",
+    "description": "A snatch-grip deadlift to build positions and pulling strength.",
+    "long_description": "Use snatch grip and execute a controlled pull from floor while preserving snatch posture and balance. Builds posterior chain strength and positional discipline for the first pull.",
+    "equipment": ["Barbell", "Bumper Plates"],
+    "dos": [
+      "Do keep shoulders over the bar and lats tight off the floor.",
+      "Do push through the floor while maintaining back angle."
+    ],
+    "donts": [
+      "Don't yank the bar with your arms.",
+      "Don't lose midfoot pressure through the lift."
+    ],
+    "tags": ["Olympic", "Snatch", "Pull", "Strength"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-clean-deadlift",
+    "name": "Clean Deadlift",
+    "type": "exercise",
+    "level": "Beginner-Intermediate",
+    "days_per_week": "N/A",
+    "goal": "Clean Start Strength",
+    "description": "A clean-grip deadlift that reinforces clean-specific floor mechanics.",
+    "long_description": "Pull from floor using clean setup and tempo to build leg drive and positional strength. Clean deadlift is a foundational progression before heavier clean pulls and full cleans.",
+    "equipment": ["Barbell", "Bumper Plates"],
+    "dos": [
+      "Do keep chest over the bar and pressure through midfoot.",
+      "Do maintain the same setup you use for your clean."
+    ],
+    "donts": [
+      "Don't rush the first pull and lose position.",
+      "Don't overextend backward at lockout."
+    ],
+    "tags": ["Olympic", "Clean", "Pull", "Strength"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-block-snatch",
+    "name": "Block Snatch",
+    "type": "exercise",
+    "level": "Intermediate-Advanced",
+    "days_per_week": "N/A",
+    "goal": "Snatch Position Specificity",
+    "description": "A snatch performed from blocks to target specific pull positions.",
+    "long_description": "Start with bar on blocks at knee or mid-thigh height and complete the snatch. Block work allows focused practice on transition, extension, and receiving mechanics without full floor pull fatigue.",
+    "equipment": ["Barbell", "Bumper Plates", "Pulling Blocks"],
+    "dos": [
+      "Do set blocks at consistent heights for repeatability.",
+      "Do stay patient into extension before pulling under."
+    ],
+    "donts": [
+      "Don't rush from the block and jump forward.",
+      "Don't lose upper-back tension at the start."
+    ],
+    "tags": ["Olympic", "Snatch", "Technique", "Power"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-block-clean",
+    "name": "Block Clean",
+    "type": "exercise",
+    "level": "Intermediate-Advanced",
+    "days_per_week": "N/A",
+    "goal": "Clean Position Specificity",
+    "description": "A clean from blocks to emphasize timing and extension from selected heights.",
+    "long_description": "Begin from blocks above the floor and perform the clean into front rack. Block clean is useful for refining second-pull mechanics, reducing setup variability, and developing confidence in the catch.",
+    "equipment": ["Barbell", "Bumper Plates", "Pulling Blocks"],
+    "dos": [
+      "Do stay over the bar until the extension is complete.",
+      "Do receive with aggressive elbows and stable feet."
+    ],
+    "donts": [
+      "Don't cut the pull short with early arm bend.",
+      "Don't crash the bar on the front rack."
+    ],
+    "tags": ["Olympic", "Clean", "Technique", "Power"],
+    "image": "assets/images/mock.webp",
+    "videoUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": "exercise-dumbbell-snatch",
+    "name": "Dumbbell Snatch",
+    "type": "exercise",
+    "level": "Beginner",
+    "days_per_week": "N/A",
+    "goal": "Unilateral Power and Coordination",
+    "description": "A one-arm snatch variation using a dumbbell for accessible power training.",
+    "long_description": "From the floor or hang, drive through hips and pull the dumbbell overhead in one motion, then lock out and stand tall. Great beginner progression before barbell snatch patterns.",
+    "equipment": ["Dumbbell"],
+    "dos": [
+      "Do use hip drive and keep the bell close to your body.",
+      "Do lock out overhead with ribs down and core braced."
+    ],
+    "donts": [
+      "Don't curl the dumbbell with your arm only.",
+      "Don't twist or overrotate your torso."
+    ],
+    "tags": ["Olympic", "Power", "Dumbbell", "Beginner"],
     "image": "assets/images/mock.webp",
     "videoUrl": "",
     "isFavorite": false
