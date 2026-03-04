@@ -1,10 +1,11 @@
-import { CalendarIcon, ChevronLeftIcon, EditIcon, EnergyIcon, ViewIcon } from '@/components/icons';
+import { CalendarIcon, ChevronLeftIcon, EditIcon, EnergyIcon, GlobeIcon, ViewIcon } from '@/components/icons';
 import { ActionSheet, ActionSheetOption } from '@/components/ui/ActionSheet';
 import { Fonts, rgba, TrenaDarkColors, TrenaMonoBlueColors } from '@/constants/theme';
 import { useAuthContext } from '@/hooks/use-auth-context';
 import { useHaptics } from '@/hooks/use-haptics';
 import { useSettings } from '@/hooks/use-settings';
 import { useTrenaTheme } from '@/hooks/use-theme-context';
+import { LANGUAGE_NAMES, type LanguageSetting, resolveLanguage, SUPPORTED_LANGUAGES } from '@/lib/i18n';
 import { cancelAllReminders, requestNotificationPermissions } from '@/lib/notifications';
 import { supabase } from '@/lib/supabase';
 import { rescheduleAllReminders } from '@/lib/workouts/repo';
@@ -14,6 +15,7 @@ import * as Haptics from 'expo-haptics';
 import * as ImagePicker from 'expo-image-picker';
 import { Redirect, router } from 'expo-router';
 import React, { useMemo, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { ActivityIndicator, Alert, Image, Pressable, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
@@ -31,6 +33,8 @@ function getDisplayNameAndAvatar(meta: Record<string, unknown>) {
 }
 
 export default function ProfileScreen() {
+  const { t } = useTranslation('profile');
+  const { t: tCommon } = useTranslation('common');
   const { isLoading, isLoggedIn, session, profile, refreshProfile, isDemo, signOutDemo } = useAuthContext();
   const [isSigningOut, setIsSigningOut] = useState(false);
   const [isUploading, setIsUploading] = useState(false);
@@ -63,18 +67,28 @@ export default function ProfileScreen() {
 
   // Determine login method from app_metadata.provider
   const loginMethod = useMemo(() => {
-    if (isDemo) return 'Demo';
+    if (isDemo) return t('auth.loginMethods.demo');
     const provider = appMeta.provider as string | undefined;
-    if (provider === 'google') return 'Google';
-    if (provider === 'email') return 'Email (OTP)';
-    return provider ? provider.charAt(0).toUpperCase() + provider.slice(1) : 'Unknown';
-  }, [appMeta.provider, isDemo]);
+    if (provider === 'google') return t('auth.loginMethods.google');
+    if (provider === 'email') return t('auth.loginMethods.email');
+    return provider ? provider.charAt(0).toUpperCase() + provider.slice(1) : t('auth.loginMethods.unknown');
+  }, [appMeta.provider, isDemo, t]);
 
   const memberSince = useMemo(() => {
     if (!user?.created_at) return '';
     const date = new Date(user.created_at);
-    return date.toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
-  }, [user?.created_at]);
+    const currentLang = resolveLanguage(settings.language);
+    const localeMap: Record<string, string> = { en: 'en-US', es: 'es-ES', fr: 'fr-FR' };
+    return date.toLocaleDateString(localeMap[currentLang] ?? 'en-US', { month: 'short', year: 'numeric' });
+  }, [user?.created_at, settings.language]);
+
+  // Get the display name for current language setting
+  const currentLanguageDisplay = useMemo(() => {
+    if (settings.language === 'system') {
+      return t('settings.language.options.system');
+    }
+    return LANGUAGE_NAMES[settings.language];
+  }, [settings.language, t]);
 
   if (!isLoading && !isLoggedIn) {
     return <Redirect href="/" />;
@@ -82,14 +96,14 @@ export default function ProfileScreen() {
 
   const onEditAvatar = () => {
     showActionSheet({
-      title: 'Change Profile Picture',
+      title: t('avatar.changeTitle'),
       options: [
         {
-          text: 'Take Photo',
+          text: t('avatar.takePhoto'),
           onPress: () => pickImage(true),
         },
         {
-          text: 'Choose from Gallery',
+          text: t('avatar.chooseGallery'),
           onPress: () => pickImage(false),
         },
       ],
@@ -104,8 +118,8 @@ export default function ProfileScreen() {
 
       if (!permission.granted) {
         Alert.alert(
-          'Permission required',
-          `We need access to your ${useCamera ? 'camera' : 'gallery'} to change your profile picture.`
+          t('avatar.permissionRequired'),
+          t('avatar.permissionMessage', { source: useCamera ? t('avatar.permissionCamera') : t('avatar.permissionGallery') })
         );
         return;
       }
@@ -130,7 +144,7 @@ export default function ProfileScreen() {
         await uploadAvatar(result.assets[0].base64, result.assets[0].uri);
       }
     } catch (error: any) {
-      Alert.alert('Selection error', error.message);
+      Alert.alert(t('avatar.selectionError'), error.message);
     }
   };
 
@@ -188,7 +202,7 @@ export default function ProfileScreen() {
         }
       }
     } catch (error: any) {
-      Alert.alert('Upload failed', error.message);
+      Alert.alert(t('avatar.uploadFailed'), error.message);
     } finally {
       setIsUploading(false);
     }
@@ -206,9 +220,9 @@ export default function ProfileScreen() {
       const { error } = await supabase.auth.signOut({ scope: 'local' });
       if (error) {
         showActionSheet({
-          title: 'Sign out failed',
+          title: t('auth.signOutFailed'),
           message: error.message,
-          options: [{ text: 'OK', onPress: () => {} }],
+          options: [{ text: tCommon('buttons.ok'), onPress: () => {} }],
         });
         return;
       }
@@ -224,7 +238,7 @@ export default function ProfileScreen() {
         <Pressable onPress={() => router.back()} style={styles.backButton}>
           <ChevronLeftIcon size={24} color={colors.text} />
         </Pressable>
-        <Text style={styles.headerTitle}>Athlete Profile</Text>
+        <Text style={styles.headerTitle}>{t('title')}</Text>
         <View style={styles.backButton} />
       </View>
 
@@ -252,10 +266,10 @@ export default function ProfileScreen() {
 
           {displayName ? <Text style={styles.displayName}>{displayName}</Text> : null}
           {email ? <Text style={styles.emailText}>{email}</Text> : null}
-          {memberSince ? <Text style={styles.memberSince}>Member since {memberSince}</Text> : null}
+          {memberSince ? <Text style={styles.memberSince}>{t('memberSince', { date: memberSince })}</Text> : null}
         </View>
 
-        <Text style={styles.sectionTitle}>Account Settings</Text>
+        <Text style={styles.sectionTitle}>{t('sections.accountSettings')}</Text>
 
         <View style={styles.settingsList}>
           {/* Theme/Appearance */}
@@ -263,10 +277,10 @@ export default function ProfileScreen() {
             style={styles.settingItem}
             onPress={() => {
               showActionSheet({
-                title: 'Select Appearance',
+                title: t('settings.appearance.selectTitle'),
                 options: [
                   {
-                    text: 'Dark',
+                    text: t('settings.appearance.options.dark'),
                     onPress: () => setMode('dark'),
                     tint: {
                       backgroundColor: TrenaDarkColors.background,
@@ -275,7 +289,7 @@ export default function ProfileScreen() {
                     },
                   },
                   {
-                    text: 'Mono Blue',
+                    text: t('settings.appearance.options.monoBlue'),
                     onPress: () => setMode('mono-blue'),
                     tint: {
                       backgroundColor: TrenaMonoBlueColors.primary,
@@ -291,10 +305,44 @@ export default function ProfileScreen() {
               <ViewIcon size={22} color={colors.primary} />
             </View>
             <View style={styles.settingInfo}>
-              <Text style={styles.settingTitle}>Appearance</Text>
+              <Text style={styles.settingTitle}>{t('settings.appearance.title')}</Text>
               <Text style={styles.settingSubtitle}>
-                {mode === 'dark' ? 'Dark theme' : 'Mono Blue theme'}
+                {mode === 'dark' ? t('settings.appearance.subtitle.dark') : t('settings.appearance.subtitle.monoBlue')}
               </Text>
+            </View>
+            <ChevronLeftIcon
+              size={20}
+              color={rgba(colors.text, 0.3)}
+              style={{ transform: [{ rotate: '180deg' }] }}
+            />
+          </Pressable>
+
+          {/* Language */}
+          <Pressable
+            style={styles.settingItem}
+            onPress={() => {
+              showActionSheet({
+                title: t('settings.language.selectTitle'),
+                options: [
+                  {
+                    text: t('settings.language.options.system'),
+                    onPress: () => updateSetting('language', 'system'),
+                  },
+                  ...SUPPORTED_LANGUAGES.map((lang) => ({
+                    text: LANGUAGE_NAMES[lang],
+                    onPress: () => updateSetting('language', lang as LanguageSetting),
+                  })),
+                ],
+              });
+              haptics.light();
+            }}
+          >
+            <View style={[styles.iconWrapper, { backgroundColor: rgba(colors.primary, 0.15) }]}>
+              <GlobeIcon size={22} color={colors.primary} />
+            </View>
+            <View style={styles.settingInfo}>
+              <Text style={styles.settingTitle}>{t('settings.language.title')}</Text>
+              <Text style={styles.settingSubtitle}>{currentLanguageDisplay}</Text>
             </View>
             <ChevronLeftIcon
               size={20}
@@ -309,8 +357,8 @@ export default function ProfileScreen() {
               <CalendarIcon size={22} color={colors.secondary} strokeWidth={2} />
             </View>
             <View style={styles.settingInfo}>
-              <Text style={styles.settingTitle}>Workout Reminders</Text>
-              <Text style={styles.settingSubtitle}>Notify when a plan is due</Text>
+              <Text style={styles.settingTitle}>{t('settings.notifications.title')}</Text>
+              <Text style={styles.settingSubtitle}>{t('settings.notifications.subtitle')}</Text>
             </View>
             <Switch
               value={settings.notifications}
@@ -320,9 +368,9 @@ export default function ProfileScreen() {
                   const hasPermission = await requestNotificationPermissions();
                   if (!hasPermission) {
                     Alert.alert(
-                      'Notifications Disabled',
-                      'Please enable notification permissions in your device settings to receive workout reminders.',
-                      [{ text: 'OK' }]
+                      t('alerts.notificationsDisabled.title'),
+                      t('alerts.notificationsDisabled.message'),
+                      [{ text: tCommon('buttons.ok') }]
                     );
                     return;
                   }
@@ -344,8 +392,8 @@ export default function ProfileScreen() {
               <EnergyIcon size={22} color={colors.tertiary} />
             </View>
             <View style={styles.settingInfo}>
-              <Text style={styles.settingTitle}>Haptic Feedback</Text>
-              <Text style={styles.settingSubtitle}>Vibrate on interactions</Text>
+              <Text style={styles.settingTitle}>{t('settings.haptics.title')}</Text>
+              <Text style={styles.settingSubtitle}>{t('settings.haptics.subtitle')}</Text>
             </View>
             <Switch
               value={settings.haptics}
@@ -371,11 +419,11 @@ export default function ProfileScreen() {
             pressed && !isSigningOut && styles.pressed,
           ]}
         >
-          <Text style={styles.signOutButtonText}>{isSigningOut ? 'Logging Out…' : 'Log Out'}</Text>
+          <Text style={styles.signOutButtonText}>{isSigningOut ? t('auth.loggingOut') : t('auth.logOut')}</Text>
         </Pressable>
 
-        <Text style={styles.loginMethodText}>Logged in via {loginMethod}</Text>
-        <Text style={styles.versionText}>VERSION {Constants.expoConfig?.version ?? '1.0.0'}</Text>
+        <Text style={styles.loginMethodText}>{t('loggedInVia', { method: loginMethod })}</Text>
+        <Text style={styles.versionText}>{tCommon('labels.version')} {Constants.expoConfig?.version ?? '1.0.0'}</Text>
       </ScrollView>
 
       <ActionSheet

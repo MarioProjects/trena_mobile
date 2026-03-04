@@ -1,0 +1,101 @@
+{
+  "title": "Actividades",
+  "tabs": {
+    "sessions": "Sesiones",
+    "programs": "Programas",
+    "templates": "Plantillas"
+  },
+  "sections": {
+    "todayWorkouts": "Entrenamientos de hoy",
+    "yourWorkouts": "Tus entrenamientos",
+    "futureWorkouts": "Entrenamientos futuros",
+    "recentWorkouts": "Entrenamientos recientes",
+    "searchResults": "Resultados de búsqueda"
+  },
+  "status": {
+    "pending": "PENDIENTE",
+    "inProgress": "EN PROGRESO",
+    "done": "COMPLETADO",
+    "cancelled": "CANCELADO"
+  },
+  "statusAction": {
+    "pending": "Pendiente",
+    "inProgress": "En progreso",
+    "done": "Completado",
+    "cancelled": "Cancelado",
+    "modifyStatus": "Modificar estado"
+  },
+  "workout": {
+    "startWorkout": "Iniciar entrenamiento",
+    "rename": "Renombrar Entrenamiento",
+    "duplicate": "Duplicar",
+    "delete": "Eliminar",
+    "noWorkoutsYet": "Aún no hay entrenamientos. Comienza tu primera sesión para verla aquí.",
+    "noWorkoutsToday": "No hay entrenamientos registrados hoy.",
+    "noFutureWorkouts": "No hay entrenamientos futuros.",
+    "noRecentWorkouts": "No hay entrenamientos recientes.",
+    "noWorkoutsFound": "No se encontraron entrenamientos",
+    "noWorkoutsFoundMessage": "Ningún entrenamiento coincide con tus filtros actuales. Intenta ajustar o limpiar tus filtros para ver más resultados.",
+    "exerciseCount": "{{count}} ejercicio",
+    "exerciseCountPlural": "{{count}} ejercicios"
+  },
+  "session": {
+    "start": "Iniciar Sesión",
+    "continue": "Continuar",
+    "finish": "Finalizar",
+    "discard": "Descartar",
+    "pause": "Pausar",
+    "resume": "Reanudar",
+    "addExercise": "Añadir Ejercicio",
+    "addSet": "Añadir Serie",
+    "removeSet": "Eliminar Serie",
+    "notes": "Notas",
+    "timer": "Temporizador de Descanso",
+    "duration": "Duración",
+    "totalVolume": "Volumen Total"
+  },
+  "set": {
+    "warmup": "Calentamiento",
+    "working": "Trabajo",
+    "dropset": "Serie Descendente",
+    "failure": "Al Fallo",
+    "reps": "Reps",
+    "weight": "Peso",
+    "time": "Tiempo",
+    "distance": "Distancia",
+    "completed": "Completado"
+  },
+  "program": {
+    "start": "Iniciar Programa",
+    "active": "Activo",
+    "completed": "Completado",
+    "weeks": "{{count}} semanas",
+    "daysPerWeek": "{{count}} días/semana"
+  },
+  "template": {
+    "create": "Crear Plantilla",
+    "edit": "Editar Plantilla",
+    "delete": "Eliminar Plantilla",
+    "use": "Usar Plantilla",
+    "exercises": "{{count}} ejercicios"
+  },
+  "history": {
+    "title": "Historial",
+    "noHistory": "Sin historial de entrenamientos aún",
+    "viewAll": "Ver Todo"
+  },
+  "empty": {
+    "sessions": {
+      "title": "Sin sesiones aún",
+      "subtitle": "Inicia tu primera sesión de entrenamiento"
+    },
+    "programs": {
+      "title": "Sin programas activos",
+      "subtitle": "Explora métodos para iniciar un programa"
+    },
+    "templates": {
+      "title": "Sin plantillas aún",
+      "subtitle": "Crea una plantilla de tus entrenamientos"
+    }
+  }
+}

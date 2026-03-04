@@ -1,0 +1,69 @@
+{
+  "title": "Profil Athlète",
+  "memberSince": "Membre depuis {{date}}",
+  "loggedInVia": "Connecté via {{method}}",
+  "sections": {
+    "accountSettings": "Paramètres du Compte"
+  },
+  "settings": {
+    "appearance": {
+      "title": "Apparence",
+      "subtitle": {
+        "dark": "Thème sombre",
+        "monoBlue": "Thème Mono Bleu"
+      },
+      "options": {
+        "dark": "Sombre",
+        "monoBlue": "Mono Bleu"
+      },
+      "selectTitle": "Sélectionner l'Apparence"
+    },
+    "language": {
+      "title": "Langue",
+      "subtitle": "{{language}}",
+      "options": {
+        "system": "Par défaut du système",
+        "en": "English",
+        "es": "Español",
+        "fr": "Français"
+      },
+      "selectTitle": "Sélectionner la Langue"
+    },
+    "notifications": {
+      "title": "Rappels d'Entraînement",
+      "subtitle": "Notifier quand un plan est dû"
+    },
+    "haptics": {
+      "title": "Retour Haptique",
+      "subtitle": "Vibrer lors des interactions"
+    }
+  },
+  "avatar": {
+    "changeTitle": "Changer la Photo de Profil",
+    "takePhoto": "Prendre une Photo",
+    "chooseGallery": "Choisir dans la Galerie",
+    "permissionRequired": "Permission requise",
+    "permissionMessage": "Nous avons besoin d'accéder à votre {{source}} pour changer votre photo de profil.",
+    "permissionCamera": "caméra",
+    "permissionGallery": "galerie",
+    "selectionError": "Erreur de sélection",
+    "uploadFailed": "Échec du téléchargement"
+  },
+  "auth": {
+    "logOut": "Se Déconnecter",
+    "loggingOut": "Déconnexion…",
+    "signOutFailed": "Échec de la déconnexion",
+    "loginMethods": {
+      "demo": "Démo",
+      "google": "Google",
+      "email": "Email (OTP)",
+      "unknown": "Inconnu"
+    }
+  },
+  "alerts": {
+    "notificationsDisabled": {
+      "title": "Notifications Désactivées",
+      "message": "Veuillez activer les permissions de notification dans les paramètres de votre appareil pour recevoir des rappels d'entraînement."
+    }
+  }
+}

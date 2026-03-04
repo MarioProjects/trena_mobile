@@ -254,7 +254,7 @@ async function getLatestStateForMethodInstanceLocal(args: {
     const { nextState, completed } = applyMethodResult({
       methodKey: args.methodKey,
       methodConfig: args.config, // Use current config
-      methodState: first.source.methodStateAtStart,
+      methodState: first.source.methodStateAtStart ?? {},
       binding: first.source.binding,
       performedSets: mergedPerformedSets,
     });

@@ -1,0 +1,46 @@
+{
+  "title": "Hoy",
+  "greeting": {
+    "morning": "Buenos días",
+    "afternoon": "Buenas tardes",
+    "evening": "Buenas noches"
+  },
+  "sections": {
+    "upNext": "Siguiente",
+    "recent": "Actividad Reciente",
+    "quickStart": "Inicio Rápido",
+    "recentWorkouts": "Entrenamientos recientes"
+  },
+  "workout": {
+    "startWorkout": "Iniciar entrenamiento",
+    "continueWorkout": "Continuar entrenamiento",
+    "openWorkout": "Abrir entrenamiento",
+    "viewDetails": "Ver Detalles",
+    "noWorkouts": "Sin entrenamientos programados",
+    "completed": "Completado",
+    "scheduled": "Programado",
+    "inProgress": "En progreso",
+    "startAWorkout": "Iniciar un entrenamiento",
+    "yourFirstOne": "Tu primero puede ser simple.",
+    "readyWhenYouAre": "Listo cuando tú lo estés.",
+    "noRecent": "Sin entrenamientos recientes en los últimos 7 días."
+  },
+  "stats": {
+    "workouts": "Entrenamientos",
+    "thisWeek": "esta semana",
+    "streak": "Racha",
+    "week": "semana",
+    "weeks": "semanas",
+    "workoutsCompleted": "Entrenamientos Completados",
+    "totalVolume": "Volumen Total",
+    "streakDays": "Días de Racha"
+  },
+  "errors": {
+    "couldntLoad": "No se pudo cargar Hoy",
+    "tryAgain": "Intentar de nuevo"
+  },
+  "empty": {
+    "title": "Sin actividad aún",
+    "subtitle": "Inicia tu primer entrenamiento para ver tu progreso aquí"
+  }
+}

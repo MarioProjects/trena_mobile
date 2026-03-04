@@ -11,6 +11,7 @@ export { ExercisesIcon } from "./ExercisesIcon";
 export { ExpandIcon } from "./ExpandIcon";
 export { FilterIcon } from "./FilterIcon";
 export { FloppyIcon } from "./FloppyIcon";
+export { GlobeIcon } from "./GlobeIcon";
 export { GoogleIcon } from "./GoogleIcon";
 export { InfoIcon } from "./InfoIcon";
 export { LearnIcon } from "./LearnIcon";

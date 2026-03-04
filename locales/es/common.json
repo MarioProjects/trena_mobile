@@ -1,0 +1,91 @@
+{
+  "navigation": {
+    "today": "Hoy",
+    "activities": "Actividades",
+    "stats": "Estadísticas",
+    "learn": "Aprender",
+    "profile": "Perfil"
+  },
+  "buttons": {
+    "ok": "Aceptar",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "done": "Hecho",
+    "close": "Cerrar",
+    "retry": "Reintentar",
+    "confirm": "Confirmar",
+    "continue": "Continuar",
+    "skip": "Omitir",
+    "start": "Iniciar",
+    "stop": "Detener",
+    "pause": "Pausar",
+    "resume": "Reanudar"
+  },
+  "labels": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "warning": "Advertencia",
+    "info": "Información",
+    "required": "Requerido",
+    "optional": "Opcional",
+    "none": "Ninguno",
+    "all": "Todos",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "more": "Más",
+    "less": "Menos",
+    "show": "Mostrar",
+    "hide": "Ocultar",
+    "version": "VERSIÓN"
+  },
+  "time": {
+    "today": "Hoy",
+    "yesterday": "Ayer",
+    "tomorrow": "Mañana",
+    "now": "Ahora",
+    "minutes": "minutos",
+    "hours": "horas",
+    "days": "días",
+    "weeks": "semanas",
+    "months": "meses"
+  },
+  "errors": {
+    "generic": "Algo salió mal",
+    "network": "Error de red. Por favor verifica tu conexión.",
+    "unauthorized": "No tienes autorización para realizar esta acción.",
+    "notFound": "No encontrado",
+    "timeout": "La solicitud expiró. Por favor intenta de nuevo."
+  },
+  "units": {
+    "reps": "reps",
+    "sets": "series",
+    "kg": "kg",
+    "lbs": "lbs",
+    "km": "km",
+    "m": "m",
+    "mi": "mi",
+    "min": "min",
+    "sec": "seg",
+    "hr": "hr"
+  },
+  "tracking": {
+    "repsWeight": "Seguimiento: reps + peso",
+    "intervalTime": "Seguimiento: intervalos de tiempo",
+    "distanceTime": "Seguimiento: distancia + tiempo (ritmo)",
+    "none": "Seguimiento: —"
+  },
+  "levels": {
+    "allLevels": "Todos los niveles",
+    "beginner": "Principiante",
+    "intermediate": "Intermedio",
+    "advanced": "Avanzado",
+    "intermediateAdvanced": "Intermedio-Avanzado",
+    "beginnerIntermediate": "Principiante-Intermedio"
+  }
+}

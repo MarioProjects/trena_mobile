@@ -1,0 +1,101 @@
+{
+  "title": "Activités",
+  "tabs": {
+    "sessions": "Sessions",
+    "programs": "Programmes",
+    "templates": "Modèles"
+  },
+  "sections": {
+    "todayWorkouts": "Entraînements du jour",
+    "yourWorkouts": "Vos entraînements",
+    "futureWorkouts": "Entraînements futurs",
+    "recentWorkouts": "Entraînements récents",
+    "searchResults": "Résultats de recherche"
+  },
+  "status": {
+    "pending": "EN ATTENTE",
+    "inProgress": "EN COURS",
+    "done": "TERMINÉ",
+    "cancelled": "ANNULÉ"
+  },
+  "statusAction": {
+    "pending": "En attente",
+    "inProgress": "En cours",
+    "done": "Terminé",
+    "cancelled": "Annulé",
+    "modifyStatus": "Modifier le statut"
+  },
+  "workout": {
+    "startWorkout": "Démarrer l'entraînement",
+    "rename": "Renommer l'Entraînement",
+    "duplicate": "Dupliquer",
+    "delete": "Supprimer",
+    "noWorkoutsYet": "Pas encore d'entraînements. Commencez votre première session pour la voir ici.",
+    "noWorkoutsToday": "Aucun entraînement enregistré aujourd'hui.",
+    "noFutureWorkouts": "Aucun entraînement futur.",
+    "noRecentWorkouts": "Aucun entraînement récent.",
+    "noWorkoutsFound": "Aucun entraînement trouvé",
+    "noWorkoutsFoundMessage": "Aucun entraînement ne correspond à vos filtres actuels. Essayez d'ajuster ou d'effacer vos filtres pour voir plus de résultats.",
+    "exerciseCount": "{{count}} exercice",
+    "exerciseCountPlural": "{{count}} exercices"
+  },
+  "session": {
+    "start": "Démarrer la Session",
+    "continue": "Continuer",
+    "finish": "Terminer",
+    "discard": "Abandonner",
+    "pause": "Pause",
+    "resume": "Reprendre",
+    "addExercise": "Ajouter un Exercice",
+    "addSet": "Ajouter une Série",
+    "removeSet": "Supprimer la Série",
+    "notes": "Notes",
+    "timer": "Minuteur de Repos",
+    "duration": "Durée",
+    "totalVolume": "Volume Total"
+  },
+  "set": {
+    "warmup": "Échauffement",
+    "working": "Travail",
+    "dropset": "Série Dégressive",
+    "failure": "À l'Échec",
+    "reps": "Reps",
+    "weight": "Poids",
+    "time": "Temps",
+    "distance": "Distance",
+    "completed": "Terminé"
+  },
+  "program": {
+    "start": "Commencer le Programme",
+    "active": "Actif",
+    "completed": "Terminé",
+    "weeks": "{{count}} semaines",
+    "daysPerWeek": "{{count}} jours/semaine"
+  },
+  "template": {
+    "create": "Créer un Modèle",
+    "edit": "Modifier le Modèle",
+    "delete": "Supprimer le Modèle",
+    "use": "Utiliser le Modèle",
+    "exercises": "{{count}} exercices"
+  },
+  "history": {
+    "title": "Historique",
+    "noHistory": "Pas encore d'historique d'entraînement",
+    "viewAll": "Voir Tout"
+  },
+  "empty": {
+    "sessions": {
+      "title": "Pas encore de sessions",
+      "subtitle": "Commencez votre première session d'entraînement"
+    },
+    "programs": {
+      "title": "Aucun programme actif",
+      "subtitle": "Parcourez les méthodes pour démarrer un programme"
+    },
+    "templates": {
+      "title": "Pas encore de modèles",
+      "subtitle": "Créez un modèle à partir de vos entraînements"
+    }
+  }
+}
